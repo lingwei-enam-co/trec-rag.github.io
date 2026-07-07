@@ -1,0 +1,1251 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
+  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>TREC 2025 RAG Track Guidelines - TREC RAG</title>
+<meta name="description" content="Version 2.0. Last Updated: Aug 13, 2025">
+
+
+  <meta name="author" content="TREC RAG 2026">
+  
+  <meta property="article:author" content="TREC RAG 2026">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TREC RAG">
+<meta property="og:title" content="TREC 2025 RAG Track Guidelines">
+<meta property="og:url" content="/trec-rag.github.io/annoucements/2025-track-guidelines/">
+
+
+  <meta property="og:description" content="Version 2.0. Last Updated: Aug 13, 2025">
+
+
+
+
+
+  <meta name="twitter:site" content="@TREC_RAG">
+  <meta name="twitter:title" content="TREC 2025 RAG Track Guidelines">
+  <meta name="twitter:description" content="Version 2.0. Last Updated: Aug 13, 2025">
+  <meta name="twitter:url" content="/trec-rag.github.io/annoucements/2025-track-guidelines/">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+  
+
+  
+
+
+
+  <meta property="article:published_time" content="2025-06-26T20:00:00-04:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="/trec-rag.github.io/annoucements/2025-track-guidelines/">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "Person",
+      "name": "TREC Retrieval-Augmented Generation (RAG) Track",
+      "url": "/trec-rag.github.io/"
+    
+  }
+</script>
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/trec-rag.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="TREC RAG Feed">
+
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/trec-rag.github.io/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+
+<!-- Mathjax Support -->
+<script type="text/javascript" async
+  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML">
+</script>
+
+
+
+    <!-- start custom head snippets -->
+
+<!-- insert favicons. use https://realfavicongenerator.net/ -->
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body class="layout--single wide">
+    <nav class="skip-links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+<div class="masthead">
+  <div class="rag-topbar" aria-label="TREC RAG participant links">
+    <div class="rag-topbar__inner">
+      <a href="https://github.com/TREC-RAG/trec-rag-data/tree/main/trec-rag-2026/test-data">Official TREC RAG 2026 test topics are available.</a>
+      <a href="https://groups.google.com/g/trec-rag-2026-participants">Join the participant mailing list →</a>
+    </div>
+  </div>
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        
+          <a class="site-logo" href="/trec-rag.github.io/"><img src="/trec-rag.github.io/assets/images/trec-rag-2026-logo.svg" alt="TREC RAG 2026"></a>
+        
+        <a class="site-title" href="/trec-rag.github.io/">
+          TREC RAG 2026
+          <span class="site-subtitle">Retrieval-Augmented Generation Track</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/">Home</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/categories/">Categories</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/tags/">Tags</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/trec24/">TREC 2024</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/trec25/">TREC 2025</a>
+            </li></ul>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+<div id="main" role="main">
+  
+  <div class="sidebar sticky">
+  
+
+
+
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+      
+      
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="/trec-rag.github.io/">
+        <img src="/trec-rag.github.io/assets/images/trec-rag-2026-logo.svg" alt="TREC RAG 2026" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="/trec-rag.github.io/" itemprop="url">TREC RAG 2026</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Retrieval-Augmented Generation Track</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+
+      
+        
+          
+        
+          
+            <li><a href="https://twitter.com/TREC_RAG" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i><span class="label">Twitter</span></a></li>
+          
+        
+          
+        
+          
+            <li><a href="https://github.com/TREC-RAG" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://github.com/TREC-RAG/trec-rag-data/tree/main" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fas fa-fw fa-database" aria-hidden="true"></i><span class="label">Dataset</span></a></li>
+          
+        
+          
+            <li><a href="https://discord.gg/HkW7j3Qwb" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-discord" aria-hidden="true"></i><span class="label">Discord</span></a></li>
+          
+        
+          
+            <li><a href="https://groups.google.com/g/trec-rag-2026-participants" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i><span class="label">Mailing List</span></a></li>
+          
+        
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="TREC 2025 RAG Track Guidelines">
+    <meta itemprop="description" content="  Version 2.0. Last Updated: Aug 13, 2025">
+    <meta itemprop="datePublished" content="2025-06-26T20:00:00-04:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="/trec-rag.github.io/annoucements/2025-track-guidelines/" class="u-url" itemprop="url">TREC 2025 RAG Track Guidelines
+</a>
+          </h1>
+          
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          34 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+        <blockquote>
+  <p>Version 2.0. Last Updated: Aug 13, 2025</p>
+</blockquote>
+
+<p>Participating teams will receive both the MS MARCO V2.1 document &amp; segment collection and a list of topic descriptions.
+For each topic, participants have the choice to participate in either all or any of three tasks following last year’s format. For the Retrieval Track (R), participating systems would provide a ranked list of segment IDs retrieved from the MS MARCO V2.1 segment collection. Next, for tracks with Augmented Generation (AG &amp; RAG), participating systems would generate an answer description (containing upto a maximum of 400 words) broken into individual sentences with citations from the MS MARCO V2.1 segment collection.</p>
+
+<blockquote>
+  <p>Participate in our RAG Track by registering for TREC at this <a href="https://trec.nist.gov">website</a>.</p>
+</blockquote>
+
+<h1 id="tasks-overview">Tasks Overview</h1>
+
+<h2 id="retrieval-task-r">Retrieval Task (R)</h2>
+<p>The retrieval task as the name suggets is an ad-hoc information retrieval task similar to the previous <a href="https://microsoft.github.io/msmarco/TREC-Deep-Learning.html">TREC Deep Learning Track</a>. Participating systems will receive a list of topics and the MS MARCO V2.1 segment collection. For each topic, the system needs to return the TREC runfile containing the ranked list containing the top 100 relevant segment IDs from the collection. The topics provided will be non-factoid 2-3 sentence long description and require long-form answer generation.</p>
+
+<blockquote>
+  <p>The “R” track emulates the previous year’s TREC R task and TREC-DL 2022/2023 tracks is for the IR audience, however, the main difference lies in using document <em>chunks</em> from the MS MARCO V2.1 segment collection instead of the MS MARCO v2.0 passage collection.</p>
+</blockquote>
+
+<h3 id="input-format-topics">Input Format (Topics)</h3>
+
+<p>List of queries as topics as JSONL: &lt;<code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code>&gt;, with each line containing the id and a topic of 2-3 sentences long narrative description.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Example of `trec_rag_2025_queries.jsonl`</span>
+...
+<span class="o">{</span><span class="s2">"id"</span>: <span class="s2">"1"</span>, <span class="s2">"title"</span>: <span class="s2">"I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="o">}</span>
+<span class="o">{</span><span class="s2">"id"</span>: <span class="s2">"2"</span>, <span class="s2">"title"</span>: <span class="s2">"I'm trying to understand how prisons operate, including issues like inmate rights, rehabilitation, voting, and the impact of race and profit motives on incarceration. Can you explain how correctional facilities address mental health, discipline, and recidivism, and also discuss the ethical and legal challenges inmates face?"</span><span class="o">}</span>
+...
+</code></pre></div></div>
+
+<h3 id="input-format-segments">Input Format (Segments)</h3>
+
+<p>MS MARCO v2.1 segment collection as JSONL: &lt;<code class="language-plaintext highlighter-rouge">msmarco_v2.1_doc_segmented_XX.json.gz</code>&gt;, each segment is present in the JSON format on each line. The fields present are:</p>
+<ul>
+  <li>docid (string): The segment ID for the MS MARCO v2.1 segment (Note: ID before “#” is the mapped document ID)</li>
+  <li>url (string): The url of the segment available on the webpage (same as the document)</li>
+  <li>title (string): The title of the segment or chunk (same as the document)</li>
+  <li>headings (string): The headings available in the segment or chunk (same as the document)</li>
+  <li>segment (string): The complete text of the segment or chunk</li>
+  <li>start_char (integer): The start character of the segment or chunk in the mapped document</li>
+  <li>end_char (integer): The end character of the segment or chunk in the mapped document</li>
+</ul>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Example of `msmarco_v2.1_doc_segmented_XX.json.gz`
+</span><span class="p">...</span>
+<span class="p">{</span>
+    <span class="s">'docid'</span><span class="p">:</span> <span class="s">'msmarco_v2.1_doc_52_1274794243#7_2564847343'</span><span class="p">,</span>
+    <span class="s">'url'</span><span class="p">:</span> <span class="s">'https://www.sociologygroup.com/industrial-revolution/'</span><span class="p">,</span>
+    <span class="s">'title'</span><span class="p">:</span> <span class="s">'Industrial Revolution: Causes, Impact and Overview'</span><span class="p">,</span>
+    <span class="s">'headings'</span><span class="p">:</span> <span class="s">'Industrial Revolution: Causes, Impact and Overview</span><span class="se">\n</span><span class="s">Industrial Revolution: Causes, Impact and Overview</span><span class="se">\n</span><span class="s">Table of Contents</span><span class="se">\n</span><span class="s">HOW DID THE INDUSTRIAL REVOLUTION START</span><span class="se">\n</span><span class="s">The impacts of the Industrial Revolution</span><span class="se">\n</span><span class="s">IMPACT ON TECHNOLOGY</span><span class="se">\n</span><span class="s">IMPACT ON ECONOMY</span><span class="se">\n</span><span class="s">IMPACT ON SOCIETY</span><span class="se">\n</span><span class="s">IMPACT ON INDIAN SOCIETY</span><span class="se">\n</span><span class="s">EMERGENCE OF SOCIOLOGY AS A DISCIPLINE</span><span class="se">\n</span><span class="s">About Meera</span><span class="se">\n</span><span class="s">'</span><span class="p">,</span>
+    <span class="s">'segment'</span><span class="p">:</span> <span class="s">'It also started agricultural trading with other countries of the continent, thus leading the country into a better financial position. The rise in population also meant an increase in demand for different other goods too. The country now was demanded to produce more output from the textile industry. This led to the need for more advancement in the textile industry of Britain. The advancements that thereby occurred in the textile industry turned out to be the chief reason for the industrial revolution. Through inventions like that of ‘Flying shuttle’ and ‘Spinning Jenny’, the textile industry of Britain became immensely advanced. The increase in population gradually led to the need for more employment. Peasant who earlier worked in rural fields thus started enclosure movement, migrating to cities in search of job. As urban centres could offer better living and employment conditions, the number of people migrating to cities saw an increase, thus leading to urbanization. With better labour force and mechanization, factories grew.'</span><span class="p">,</span>
+    <span class="s">'start_char'</span><span class="p">:</span> <span class="mi">3926</span><span class="p">,</span>
+    <span class="s">'end_char'</span><span class="p">:</span> <span class="mi">4968</span>
+<span class="p">},</span>
+<span class="p">{</span>
+    <span class="s">'docid'</span><span class="p">:</span> <span class="s">'msmarco_v2.1_doc_00_378699409#2_708658780'</span><span class="p">,</span>
+    <span class="s">'url'</span><span class="p">:</span> <span class="s">'http://apworldipedia.com/index.php?title=AP_Worldipedia'</span><span class="p">,</span>
+    <span class="s">'title'</span><span class="p">:</span> <span class="s">'AP Worldipedia - AP Worldipedia'</span><span class="p">,</span>
+    <span class="s">'headings'</span><span class="p">:</span> <span class="s">'AP Worldipedia</span><span class="se">\n</span><span class="s">AP Worldipedia</span><span class="se">\n</span><span class="s">AP World History: Modern: Course Content</span><span class="se">\n</span><span class="s">1200 to 1450</span><span class="se">\n</span><span class="s">1450 to 1750</span><span class="se">\n</span><span class="s">1750 to 1900</span><span class="se">\n</span><span class="s">The Legacy (old) Course</span><span class="se">\n</span><span class="s">How to Write Articles</span><span class="se">\n</span><span class="s">'</span><span class="p">,</span>
+    <span class="s">'segment'</span><span class="p">:</span> <span class="s">'Causes and Events from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.3 The Columbian Exchange</span><span class="se">\n</span><span class="s">Topic 4.4 Maritime Empires Established</span><span class="se">\n</span><span class="s">Topic 4.5 Maritime Empires Maintained and Developed</span><span class="se">\n</span><span class="s">Topic 4.6 Internal and External Challenges to State Power from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.7 Changing Social Hierarchies 1450 to 1750</span><span class="se">\n</span><span class="s">1750 to 1900</span><span class="se">\n\n</span><span class="s">Unit 5 Revolutions</span><span class="se">\n</span><span class="s">Topic 5.1 The Enlightenment</span><span class="se">\n</span><span class="s">Topic 5.2 Nationalism and Revolutions</span><span class="se">\n</span><span class="s">Topic 5.3 Industrial Revolution Begins</span><span class="se">\n</span><span class="s">Topic 5.4 Industrialization Spreads</span><span class="se">\n</span><span class="s">Topic 5.5 Technology of the Industrial Age</span><span class="se">\n</span><span class="s">Topic 5.6 Industrialization: Government’s Role</span><span class="se">\n</span><span class="s">Topic 5.7 Economic Developments and Innovations in the Industrial Age</span><span class="se">\n</span><span class="s">Topic 5.8 Reactions to the Industrial Economy</span><span class="se">\n</span><span class="s">Topic 5.9 Society and the Industrial Age</span><span class="se">\n\n</span><span class="s">Unit 6 Consequences of Industrialization</span><span class="se">\n</span><span class="s">Topic 4.1 Technological Innovations from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.2 Exploration: Causes and Events from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.3 The Columbian Exchange</span><span class="se">\n</span><span class="s">Topic 4.4 Maritime Empires Established</span><span class="se">\n</span><span class="s">Topic 4.5 Maritime Empires Maintained and Developed</span><span class="se">\n</span><span class="s">Topic 4.6 Internal and External Challenges to State Power from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.7 Changing Social Hierarchies 1450 to 1750</span><span class="se">\n</span><span class="s">The Legacy (old) Course</span><span class="se">\n\n</span><span class="s">Period 1: 8000 BCE to 600 BCE</span><span class="se">\n</span><span class="s">Key Concept 1.1 Big Geography and the Peopling of the Earth</span><span class="se">\n</span><span class="s">Key Concept 1.2 The Neolithic Revolution and Early Agricultural Societies</span><span class="se">\n</span><span class="s">Key Concept 1.3 The Development and Interaction of Early Agricultural, Pastoral and Urban Societies</span><span class="se">\n\n</span><span class="s">Period 4: 1450 to 1750</span><span class="se">\n</span><span class="s">Key Concept 4.1 Globalizing Networks of Communication and Exchange</span><span class="se">\n</span><span class="s">Key Concept 4.2 New Forms of Social Organization and Modes of Production</span><span class="se">\n</span><span class="s">Key Concept 4.3 State Consolidation and Imperial Expansion</span><span class="se">\n\n</span><span class="s">Period 2: 600 CE to 600 CE</span><span class="se">\n</span><span class="s">Key Concept 2.1 The Development and Codification of Religious and Cultural Traditions</span><span class="se">\n</span><span class="s">Key Concept 2.2 The Development of States and Empires</span><span class="se">\n</span><span class="s">Key Concept 2.3 Emergence of Transregional Networks of Communication and Exchange</span><span class="se">\n\n</span><span class="s">Period 5: 1750 to 1900</span><span class="se">\n</span><span class="s">Key Concept 5.1 Industrialization and Global Capitalism</span><span class="se">\n</span><span class="s">Key Concept 5.2 Imperialism and Nation-State Formation</span><span class="se">\n</span><span class="s">Key Concept 5.3 Nationalism, Revolution, and Reform</span><span class="se">\n</span><span class="s">Key Concept 5.4 Global Migration</span><span class="se">\n\n</span><span class="s">Period 3: 600 to 1450</span><span class="se">\n</span><span class="s">Key Concept 3.1 Expansion and Intensification of Communication and Exchange Networks</span><span class="se">\n</span><span class="s">Key Concept 3.2 Continuity and Innovation of State Forms and Their Interactions</span><span class="se">\n</span><span class="s">Key Concept 3.3 Increased Economic Productive Capacity and its Consequences</span><span class="se">\n\n</span><span class="s">Period 6: 1900 to Present</span><span class="se">\n</span><span class="s">Key Concept 6.1 Science and the Environment</span><span class="se">\n</span><span class="s">Key Concept 6.2 Global Conflicts and Their Consequences</span><span class="se">\n</span><span class="s">Key Concept 6.3 New Conceptualizations of Global Economy, Society, and Culture</span><span class="se">\n</span><span class="s">How to Write Articles</span><span class="se">\n</span><span class="s">How to Write in WikiText</span><span class="se">\n</span><span class="s">How to put an Image in your Article</span><span class="se">\n</span><span class="s">Grading Rubric for Writing Articles</span><span class="se">\n</span><span class="s">Note: the designations "AP" and "Advanced Placement are property of the College Board which does not endorse this website or have any connection to it.'</span><span class="p">,</span>
+    <span class="s">'start_char'</span><span class="p">:</span> <span class="mi">1376</span><span class="p">,</span>
+    <span class="s">'end_char'</span><span class="p">:</span> <span class="mi">4212</span>
+<span class="p">},</span>
+<span class="p">...</span>
+</code></pre></div></div>
+
+<h3 id="output-format-ranked-results">Output Format (Ranked Results)</h3>
+<p>Participants should provide their output in the standard TREC format containing top-k=<code class="language-plaintext highlighter-rouge">100</code> MS MARCO v2.1 segments as TSV: &lt;<code class="language-plaintext highlighter-rouge">r_output_trec_rag_2025.tsv</code>&gt; for each individual topic. Each set of ranked results for a set of topics appears in a single file. We will take a maximum of 100 results from each participant, more than 100 results will be truncated. Each line of this file contains six whitespace-separated entries:</p>
+<ul>
+  <li>Topic ID (topic identifier taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code>)</li>
+  <li>The fixed string “Q0”</li>
+  <li>Segment ID (from the docid field in <code class="language-plaintext highlighter-rouge">msmarco_v2.1_doc_segmented_XX.json.gz</code>)</li>
+  <li>Rank (which is the rank of the segment retrieved)</li>
+  <li>Score (integer or float that generated the ranking. This score must be in non-increasing order)</li>
+  <li>Run ID (where you mention the ID of the run you are submitting)</li>
+</ul>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>...
+<span class="c"># Example of how to return the top-100 qrels</span>
+1 Q0 msmarco_v2.1_doc_16_1041913392#3_1268938142 1 0.613857 my-run
+1 Q0 msmarco_v2.1_doc_14_1198634226#9_2470404444 2 0.606288 my-run
+1 Q0 msmarco_v2.1_doc_12_201312571#0_394394285 3 0.605989 my-run
+1 Q0 msmarco_v2.1_doc_02_1169633399#2_1963227104 4 0.604151 my-run
+1 Q0 msmarco_v2.1_doc_23_947922085#6_2108546861 5 0.596849 my-run
+1 Q0 msmarco_v2.1_doc_23_564615817#13_1256293300 6 0.596674 my-run
+1 Q0 msmarco_v2.1_doc_20_59107962#5_138816780 7 0.593601 my-run
+1 Q0 msmarco_v2.1_doc_24_1126649978#7_2394434427 8 0.590953 my-run
+1 Q0 msmarco_v2.1_doc_12_201312571#1_394396180 9 0.590736 my-run
+1 Q0 msmarco_v2.1_doc_23_564615817#12_1256290771 10 0.590155 my-run
+1 Q0 msmarco_v2.1_doc_13_730347647#3_1661787859 11 0.590002 my-run
+1 Q0 msmarco_v2.1_doc_03_952676544#10_1612297487 12 0.589952 my-run
+1 Q0 msmarco_v2.1_doc_02_1708666011#1_2905243606 13 0.589917 my-run
+1 Q0 msmarco_v2.1_doc_29_6222783#1_12232334 14 0.589259 my-run
+1 Q0 msmarco_v2.1_doc_03_1565360904#14_2631260538 15 0.588983 my-run
+1 Q0 msmarco_v2.1_doc_16_339852969#2_601767683 16 0.588766 my-run
+1 Q0 msmarco_v2.1_doc_05_1682672492#12_3232855509 17 0.588633 my-run
+1 Q0 msmarco_v2.1_doc_24_1126649978#8_2394436421 18 0.588606 my-run
+1 Q0 msmarco_v2.1_doc_03_952487890#11_1612181372 19 0.587185 my-run
+1 Q0 msmarco_v2.1_doc_24_1132995963#0_2408027424 20 0.587181 my-run
+...
+</code></pre></div></div>
+
+<h2 id="relevance-judgment">Relevance Judgment</h2>
+<p>We are introducing an experimental subtask beginning this year. As part of this subtask, participants will have the opportunity to submit their own QREL (relevance judgment) files. To ensure meaningful overlap among submissions, the assessment pool should consist of the top-k=<code class="language-plaintext highlighter-rouge">20</code> scored documents from the baseline runs available <a href="https://github.com/castorini/ragnarok_data/tree/main/rag25/retrieve_results/MISC">here</a>.</p>
+
+<p>Please note that this is an experimental subtask. While we welcome and encourage participation, we do not guarantee that the submitted relevance judgments will be used in the official evaluations.</p>
+
+<h3 id="output-format">Output Format</h3>
+<p>Participants should provide their output in the standard TREC format containing MS MARCO v2.1 segments as TSV: &lt;<code class="language-plaintext highlighter-rouge">r_output_trec_rag_2025.tsv</code>&gt; for each individual topic. Each line of this file contains six whitespace-separated entries:</p>
+<ul>
+  <li>Topic ID (topic identifier taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code>)</li>
+  <li>The fixed string “Q0”</li>
+  <li>Segment ID (from the docid field in <code class="language-plaintext highlighter-rouge">msmarco_v2.1_doc_segmented_XX.json.gz</code>)</li>
+  <li>Judgment (relevance label for the Segment)</li>
+  <li>Confidence score (integer or float for the generated label. Assign all 1 if not applicable.)</li>
+  <li>Run ID (where you mention the ID of the run you are submitting)</li>
+</ul>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>...
+1 Q0 msmarco_v2.1_doc_16_1041913392#3_1268938142 3 1 my-qrel
+1 Q0 msmarco_v2.1_doc_12_201312571#0_394394285 2 1 my-qrel
+1 Q0 msmarco_v2.1_doc_14_1198634226#9_2470404444 3 1 my-qrel
+...
+</code></pre></div></div>
+
+<p>Here is the tentative guidelines we will be using for the relevance assessments:</p>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>0 - Not relevant
+1 - maybe related to the narrative, but doesn<span class="s1">'t answer any part of the narrative
+2 - answers 1 part of the narrative
+3 - answers 2-3 parts of the narrative
+4 - answers 4+ parts of the narrative
+</span></code></pre></div></div>
+
+<h2 id="augmented-generation-task-ag">Augmented Generation Task (AG)</h2>
+
+<p>The Augmented Generation task emulates the modern-day RAG task to return the summarized answer ground based on the information available in the pre-determined list of top-k segments provided to the participant.  Participating systems will receive a list of topics, MS MARCO V2.1 segment collection and the ranked list of the top-k relevant segments for each individual topic. The topics provided will be non-factoid and require long-form answer generation.</p>
+
+<blockquote>
+  <p>The AG track is for the NLP audience, focused on the generation output and quality. We provide the top-k retrieved segments, which allows the participants to focus on the answer generation quality, by grounding on the set of chunks of segments, and generate an informative &amp; summarized answer.</p>
+</blockquote>
+
+<h3 id="input-format-topics-1">Input Format (Topics)</h3>
+
+<p>List of queries as topics as JSONL: &lt;<code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code>&gt;, with each line containing the narrative_id and a 2-3 sentence long description of the topic.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Example of `trec_rag_2025_queries.jsonl`</span>
+...
+<span class="o">{</span><span class="s2">"id"</span>: <span class="s2">"1"</span>, <span class="s2">"title"</span>: <span class="s2">"I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="o">}</span>
+<span class="o">{</span><span class="s2">"id"</span>: <span class="s2">"2"</span>, <span class="s2">"title"</span>: <span class="s2">"I'm trying to understand how prisons operate, including issues like inmate rights, rehabilitation, voting, and the impact of race and profit motives on incarceration. Can you explain how correctional facilities address mental health, discipline, and recidivism, and also discuss the ethical and legal challenges inmates face?"</span><span class="o">}</span>
+...
+</code></pre></div></div>
+
+<h3 id="input-format-segments-1">Input Format (Segments)</h3>
+
+<p>MS MARCO v2.1 segment collection as JSONL: &lt;<code class="language-plaintext highlighter-rouge">msmarco_v2.1_doc_segmented_XX.json.gz</code>&gt;, each document is present in the JSON format on each line. The fields present for each document are:</p>
+<ul>
+  <li>docid (string): The segment ID for the MS MARCO v2.1 segment (Note: ID before “#” is the mapped document ID)</li>
+  <li>url (string): The url of the segment available on the webpage (same as the document)</li>
+  <li>title (string): The title of the segment or chunk (same as the document)</li>
+  <li>headings (string): The headings available in the segment or chunk (same as the document)</li>
+  <li>segment (string): The complete text of the segment or chunk</li>
+  <li>start_char (integer): The start character of the segment or chunk in the mapped document</li>
+  <li>end_char (integer): The end character of the segment or chunk in the mapped document</li>
+</ul>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Example of `msmarco_v2.1_doc_segmented_XX.json.gz`
+</span><span class="p">...</span>
+<span class="p">{</span>
+    <span class="s">'docid'</span><span class="p">:</span> <span class="s">'msmarco_v2.1_doc_52_1274794243#7_2564847343'</span><span class="p">,</span>
+    <span class="s">'url'</span><span class="p">:</span> <span class="s">'https://www.sociologygroup.com/industrial-revolution/'</span><span class="p">,</span>
+    <span class="s">'title'</span><span class="p">:</span> <span class="s">'Industrial Revolution: Causes, Impact and Overview'</span><span class="p">,</span>
+    <span class="s">'headings'</span><span class="p">:</span> <span class="s">'Industrial Revolution: Causes, Impact and Overview</span><span class="se">\n</span><span class="s">Industrial Revolution: Causes, Impact and Overview</span><span class="se">\n</span><span class="s">Table of Contents</span><span class="se">\n</span><span class="s">HOW DID THE INDUSTRIAL REVOLUTION START</span><span class="se">\n</span><span class="s">The impacts of the Industrial Revolution</span><span class="se">\n</span><span class="s">IMPACT ON TECHNOLOGY</span><span class="se">\n</span><span class="s">IMPACT ON ECONOMY</span><span class="se">\n</span><span class="s">IMPACT ON SOCIETY</span><span class="se">\n</span><span class="s">IMPACT ON INDIAN SOCIETY</span><span class="se">\n</span><span class="s">EMERGENCE OF SOCIOLOGY AS A DISCIPLINE</span><span class="se">\n</span><span class="s">About Meera</span><span class="se">\n</span><span class="s">'</span><span class="p">,</span>
+    <span class="s">'segment'</span><span class="p">:</span> <span class="s">'It also started agricultural trading with other countries of the continent, thus leading the country into a better financial position. The rise in population also meant an increase in demand for different other goods too. The country now was demanded to produce more output from the textile industry. This led to the need for more advancement in the textile industry of Britain. The advancements that thereby occurred in the textile industry turned out to be the chief reason for the industrial revolution. Through inventions like that of ‘Flying shuttle’ and ‘Spinning Jenny’, the textile industry of Britain became immensely advanced. The increase in population gradually led to the need for more employment. Peasant who earlier worked in rural fields thus started enclosure movement, migrating to cities in search of job. As urban centres could offer better living and employment conditions, the number of people migrating to cities saw an increase, thus leading to urbanization. With better labour force and mechanization, factories grew.'</span><span class="p">,</span>
+    <span class="s">'start_char'</span><span class="p">:</span> <span class="mi">3926</span><span class="p">,</span>
+    <span class="s">'end_char'</span><span class="p">:</span> <span class="mi">4968</span>
+<span class="p">},</span>
+<span class="p">{</span>
+    <span class="s">'docid'</span><span class="p">:</span> <span class="s">'msmarco_v2.1_doc_00_378699409#2_708658780'</span><span class="p">,</span>
+    <span class="s">'url'</span><span class="p">:</span> <span class="s">'http://apworldipedia.com/index.php?title=AP_Worldipedia'</span><span class="p">,</span>
+    <span class="s">'title'</span><span class="p">:</span> <span class="s">'AP Worldipedia - AP Worldipedia'</span><span class="p">,</span>
+    <span class="s">'headings'</span><span class="p">:</span> <span class="s">'AP Worldipedia</span><span class="se">\n</span><span class="s">AP Worldipedia</span><span class="se">\n</span><span class="s">AP World History: Modern: Course Content</span><span class="se">\n</span><span class="s">1200 to 1450</span><span class="se">\n</span><span class="s">1450 to 1750</span><span class="se">\n</span><span class="s">1750 to 1900</span><span class="se">\n</span><span class="s">The Legacy (old) Course</span><span class="se">\n</span><span class="s">How to Write Articles</span><span class="se">\n</span><span class="s">'</span><span class="p">,</span>
+    <span class="s">'segment'</span><span class="p">:</span> <span class="s">'Causes and Events from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.3 The Columbian Exchange</span><span class="se">\n</span><span class="s">Topic 4.4 Maritime Empires Established</span><span class="se">\n</span><span class="s">Topic 4.5 Maritime Empires Maintained and Developed</span><span class="se">\n</span><span class="s">Topic 4.6 Internal and External Challenges to State Power from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.7 Changing Social Hierarchies 1450 to 1750</span><span class="se">\n</span><span class="s">1750 to 1900</span><span class="se">\n\n</span><span class="s">Unit 5 Revolutions</span><span class="se">\n</span><span class="s">Topic 5.1 The Enlightenment</span><span class="se">\n</span><span class="s">Topic 5.2 Nationalism and Revolutions</span><span class="se">\n</span><span class="s">Topic 5.3 Industrial Revolution Begins</span><span class="se">\n</span><span class="s">Topic 5.4 Industrialization Spreads</span><span class="se">\n</span><span class="s">Topic 5.5 Technology of the Industrial Age</span><span class="se">\n</span><span class="s">Topic 5.6 Industrialization: Government’s Role</span><span class="se">\n</span><span class="s">Topic 5.7 Economic Developments and Innovations in the Industrial Age</span><span class="se">\n</span><span class="s">Topic 5.8 Reactions to the Industrial Economy</span><span class="se">\n</span><span class="s">Topic 5.9 Society and the Industrial Age</span><span class="se">\n\n</span><span class="s">Unit 6 Consequences of Industrialization</span><span class="se">\n</span><span class="s">Topic 4.1 Technological Innovations from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.2 Exploration: Causes and Events from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.3 The Columbian Exchange</span><span class="se">\n</span><span class="s">Topic 4.4 Maritime Empires Established</span><span class="se">\n</span><span class="s">Topic 4.5 Maritime Empires Maintained and Developed</span><span class="se">\n</span><span class="s">Topic 4.6 Internal and External Challenges to State Power from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.7 Changing Social Hierarchies 1450 to 1750</span><span class="se">\n</span><span class="s">The Legacy (old) Course</span><span class="se">\n\n</span><span class="s">Period 1: 8000 BCE to 600 BCE</span><span class="se">\n</span><span class="s">Key Concept 1.1 Big Geography and the Peopling of the Earth</span><span class="se">\n</span><span class="s">Key Concept 1.2 The Neolithic Revolution and Early Agricultural Societies</span><span class="se">\n</span><span class="s">Key Concept 1.3 The Development and Interaction of Early Agricultural, Pastoral and Urban Societies</span><span class="se">\n\n</span><span class="s">Period 4: 1450 to 1750</span><span class="se">\n</span><span class="s">Key Concept 4.1 Globalizing Networks of Communication and Exchange</span><span class="se">\n</span><span class="s">Key Concept 4.2 New Forms of Social Organization and Modes of Production</span><span class="se">\n</span><span class="s">Key Concept 4.3 State Consolidation and Imperial Expansion</span><span class="se">\n\n</span><span class="s">Period 2: 600 CE to 600 CE</span><span class="se">\n</span><span class="s">Key Concept 2.1 The Development and Codification of Religious and Cultural Traditions</span><span class="se">\n</span><span class="s">Key Concept 2.2 The Development of States and Empires</span><span class="se">\n</span><span class="s">Key Concept 2.3 Emergence of Transregional Networks of Communication and Exchange</span><span class="se">\n\n</span><span class="s">Period 5: 1750 to 1900</span><span class="se">\n</span><span class="s">Key Concept 5.1 Industrialization and Global Capitalism</span><span class="se">\n</span><span class="s">Key Concept 5.2 Imperialism and Nation-State Formation</span><span class="se">\n</span><span class="s">Key Concept 5.3 Nationalism, Revolution, and Reform</span><span class="se">\n</span><span class="s">Key Concept 5.4 Global Migration</span><span class="se">\n\n</span><span class="s">Period 3: 600 to 1450</span><span class="se">\n</span><span class="s">Key Concept 3.1 Expansion and Intensification of Communication and Exchange Networks</span><span class="se">\n</span><span class="s">Key Concept 3.2 Continuity and Innovation of State Forms and Their Interactions</span><span class="se">\n</span><span class="s">Key Concept 3.3 Increased Economic Productive Capacity and its Consequences</span><span class="se">\n\n</span><span class="s">Period 6: 1900 to Present</span><span class="se">\n</span><span class="s">Key Concept 6.1 Science and the Environment</span><span class="se">\n</span><span class="s">Key Concept 6.2 Global Conflicts and Their Consequences</span><span class="se">\n</span><span class="s">Key Concept 6.3 New Conceptualizations of Global Economy, Society, and Culture</span><span class="se">\n</span><span class="s">How to Write Articles</span><span class="se">\n</span><span class="s">How to Write in WikiText</span><span class="se">\n</span><span class="s">How to put an Image in your Article</span><span class="se">\n</span><span class="s">Grading Rubric for Writing Articles</span><span class="se">\n</span><span class="s">Note: the designations "AP" and "Advanced Placement are property of the College Board which does not endorse this website or have any connection to it.'</span><span class="p">,</span>
+    <span class="s">'start_char'</span><span class="p">:</span> <span class="mi">1376</span><span class="p">,</span>
+    <span class="s">'end_char'</span><span class="p">:</span> <span class="mi">4212</span>
+<span class="p">},</span>
+<span class="p">...</span>
+</code></pre></div></div>
+
+<h3 id="input-format-ranked-results">Input Format (Ranked Results)</h3>
+
+<p>Top-100 retrieved segments for each individual topic using our baseline retrieval system on the MS MARCO v2.1 segment collection: &lt;<code class="language-plaintext highlighter-rouge">baseline_r_out.tsv</code>&gt;.
+We will provide a maximum of 100 segments for each individual topic. 
+This file has the same format as the output file for the retrieval task.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>- Topic ID <span class="o">(</span>taken from <span class="sb">`</span>trec_rag_2025_queries.jsonl<span class="sb">`</span><span class="o">)</span>
+- The fixed string “Q0”
+- Segment ID <span class="o">(</span>from the docid field <span class="k">in</span> <span class="sb">`</span>msmarco_v2.1_doc_segmented_XX.json.gz<span class="sb">`</span><span class="o">)</span>
+- Rank <span class="o">(</span>which is the rank of the segment retrieved<span class="o">)</span>
+- Score <span class="o">(</span>integer or float that generated the ranking. This score must be <span class="k">in </span>descending, non-increasing order<span class="o">)</span>
+- Run ID <span class="o">(</span>where you mention the ID of the run you are submitting<span class="o">)</span>
+</code></pre></div></div>
+
+<p>We will additionally provide reranker requests JSONL file, &lt;<code class="language-plaintext highlighter-rouge">baseline_r_out.jsonl</code>`&gt;, described at the end of the section <a href="https://github.com/castorini/ragnarok/blob/main/docs/rag25.md#retrieval---bm25">here</a>, where each line is a JSON object with the following fields:</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span>
+    <span class="s">"query"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s">"qid"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="c1"># narrative_id
+</span>        <span class="s">"text"</span><span class="p">:</span> <span class="s">"I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span> <span class="c1"># narrative
+</span>    <span class="p">},</span> 
+    <span class="s">"candidates"</span><span class="p">:</span> <span class="p">[</span>
+        <span class="p">{</span>
+            <span class="s">"docid"</span><span class="p">:</span> <span class="s">"msmarco_v2.1_doc_..."</span><span class="p">,</span>
+            <span class="s">"score"</span><span class="p">:</span> <span class="mf">18.2876</span><span class="p">,</span>
+            <span class="s">"doc"</span><span class="p">:</span> 
+            <span class="p">{</span>
+                <span class="s">"url"</span><span class="p">:</span> <span class="s">"..."</span><span class="p">,</span>
+                <span class="s">"title"</span><span class="p">:</span> <span class="s">"..."</span><span class="p">,</span>
+                <span class="s">"headings"</span><span class="p">:</span> <span class="s">"..."</span><span class="p">,</span>
+                <span class="s">"segment"</span><span class="p">:</span> <span class="s">"..."</span><span class="p">,</span>
+                <span class="s">"start_char"</span><span class="p">:</span> <span class="mi">1234</span><span class="p">,</span>
+                <span class="s">"end_char"</span><span class="p">:</span> <span class="mi">4567</span>
+            <span class="p">}</span>
+        <span class="p">},</span>
+        <span class="p">{</span>
+            <span class="p">...</span>
+        <span class="p">}</span>
+    <span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<p>Providing the url, title, headings, segment, start_char, and end_char fields for each candidate segment will help participants with limitations in downloading the entire MS MARCO v2.1 segment collection, to still get to participate in the AG task.</p>
+
+<h3 id="output-format-ag-output">Output Format (AG Output)</h3>
+
+<p>Participants should provide their output in the standard JSONL format containing the following JSON information as &lt;<code class="language-plaintext highlighter-rouge">ag_output_trec_rag_2025.jsonl</code>&gt; for each individual topic. The final RAG answer should provided in the following JSON format. Each line of this JSONL file contains the following entries:</p>
+
+<p>Format 1:</p>
+
+<ul>
+  <li>team_id (string) containing your team tag</li>
+  <li>run_id (string) containing your run tag</li>
+  <li>type (string) run type, manual or automatic</li>
+  <li>narrative_id (string) from the id taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code></li>
+  <li>narrative (string) the 2-3 sentence long description of the topic taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code></li>
+  <li>prompt (string, optional) contianing the detailed prompt used for response generation.</li>
+  <li>references (array) containing the ranked list of top-k segment IDs from the retrieval stage (a maximum of only 100 segments is allowed)</li>
+  <li>answer (array) containing the list of sentences (such that the total response length is less than 400 words) and citations from the <code class="language-plaintext highlighter-rouge">references</code> list. The <code class="language-plaintext highlighter-rouge">text</code> field contains the response and <code class="language-plaintext highlighter-rouge">citations</code> field contains the (zero-indexed) reference of the segment from the <code class="language-plaintext highlighter-rouge">references</code> list (sorted from highest to lowest citation support).</li>
+</ul>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span>
+    <span class="s">"metadata"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s">"team_id"</span><span class="p">:</span> <span class="s">"my-awesome-team"</span><span class="p">,</span>
+        <span class="s">"run_id"</span><span class="p">:</span> <span class="s">"my-awesome-run"</span><span class="p">,</span>
+        <span class="s">"type"</span><span class="p">:</span> <span class="s">"automatic"</span><span class="p">,</span>
+        <span class="s">"narrative_id"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="c1"># id
+</span>        <span class="s">"narrative"</span><span class="p">:</span> <span class="s">"I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="p">,</span> <span class="c1"># text query
+</span>        <span class="s">"prompt"</span><span class="p">:</span> <span class="s">"Based on trusted sources, provide a factual and comprehensive answer to the following narrative: I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="p">,</span>
+    <span class="p">},</span>
+    <span class="s">"references"</span><span class="p">:</span> <span class="p">[</span> <span class="c1"># top-k segments returned used from the retrieval step. We have k equals to 100 segments for this example.
+</span>        <span class="s">'msmarco_v2.1_doc_16_1041913392#3_1268938142'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_14_1198634226#9_2470404444'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_12_201312571#0_394394285'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_02_1169633399#2_1963227104'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_947922085#6_2108546861'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_564615817#13_1256293300'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_20_59107962#5_138816780'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1126649978#7_2394434427'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_12_201312571#1_394396180'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_564615817#12_1256290771'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_13_730347647#3_1661787859'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_952676544#10_1612297487'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_02_1708666011#1_2905243606'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_29_6222783#1_12232334'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_1565360904#14_2631260538'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_16_339852969#2_601767683'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_05_1682672492#12_3232855509'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1126649978#8_2394436421'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_952487890#11_1612181372'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1132995963#0_2408027424'</span><span class="p">,</span>
+        <span class="p">...</span>
+    <span class="p">],</span>
+    <span class="s">"answer"</span><span class="p">:</span> <span class="p">[</span> <span class="c1"># RAG answer broken into sentences with each answer sentence grounding information from the index mentioned in references.
+</span>            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"The Industrial Revolution began in Britain in the mid-18th century, fueled by its abundant coal and iron resources, a large labor force, and access to capital and global trade networks."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">15</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"Technological innovations like the steam engine, telegraph, spinning jenny, and power loom dramatically increased productivity and reshaped industries."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">8</span><span class="p">,</span> <span class="mi">16</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"These technological breakthroughs increased productivity and transformed global transportation and communication, fueling trade and migration across continents."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">6</span><span class="p">,</span> <span class="mi">12</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"As fewer people were needed on farms due to mechanization, populations moved to cities for factory jobs, driving rapid urbanization and demographic shifts."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">5</span><span class="p">,</span> <span class="mi">13</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"This urban migration led to crowded living conditions, labor exploitation, and child labor, prompting the rise of labor unions and demands for reforms."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">9</span><span class="p">,</span> <span class="mi">14</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"Figures like Henry Ford played a transformative role during the Second Industrial Revolution by introducing the assembly line, which dramatically boosted production efficiency."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">16</span><span class="p">,</span> <span class="mi">18</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"The technological foundation laid during this era continues to influence the modern world through innovations like robotics, automation, and immersive technologies."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">11</span><span class="p">,</span> <span class="mi">17</span><span class="p">]}</span>
+        <span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<p>Format 2 (similar to other tracks):</p>
+
+<ul>
+  <li>team_id (string) containing your team tag</li>
+  <li>run_id (string) containing your run tag</li>
+  <li>type (string) run type, manual or automatic</li>
+  <li>narrative_id (string) from the id taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code></li>
+  <li>narrative (string) the 2-3 sentence long description of the topic taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code></li>
+  <li>prompt (string, optional) contianing the detailed prompt used for response generation.</li>
+  <li>references (array) containing the ranked list of top-k segment IDs from the retrieval stage (a maximum of only 100 segments is allowed)</li>
+  <li>answer (array) containing the list of sentences (such that the total response length is less than 400 words) and citations from the <code class="language-plaintext highlighter-rouge">references</code> list. The <code class="language-plaintext highlighter-rouge">text</code> field contains the response and <code class="language-plaintext highlighter-rouge">citations</code> field contains the ID of the segment (sorted from highest to lowest citation support).</li>
+</ul>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span>
+    <span class="s">"metadata"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s">"team_id"</span><span class="p">:</span> <span class="s">"my-awesome-team"</span><span class="p">,</span>
+        <span class="s">"run_id"</span><span class="p">:</span> <span class="s">"my-awesome-run"</span><span class="p">,</span>
+        <span class="s">"type"</span><span class="p">:</span> <span class="s">"automatic"</span><span class="p">,</span>
+        <span class="s">"narrative_id"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="c1"># id
+</span>        <span class="s">"narrative"</span><span class="p">:</span> <span class="s">"I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="p">,</span> <span class="c1"># text query
+</span>        <span class="s">"prompt"</span><span class="p">:</span> <span class="s">"Based on trusted sources, provide a factual and comprehensive answer to the following narrative: I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="p">,</span>
+    <span class="p">},</span>
+    <span class="s">"references"</span><span class="p">:</span> <span class="p">[</span> <span class="c1"># top-k segments returned used from the retrieval step. We have k equals to 100 segments for this example.
+</span>        <span class="s">'msmarco_v2.1_doc_16_1041913392#3_1268938142'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_14_1198634226#9_2470404444'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_12_201312571#0_394394285'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_02_1169633399#2_1963227104'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_947922085#6_2108546861'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_564615817#13_1256293300'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_20_59107962#5_138816780'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1126649978#7_2394434427'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_12_201312571#1_394396180'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_564615817#12_1256290771'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_13_730347647#3_1661787859'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_952676544#10_1612297487'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_02_1708666011#1_2905243606'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_29_6222783#1_12232334'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_1565360904#14_2631260538'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_16_339852969#2_601767683'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_05_1682672492#12_3232855509'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1126649978#8_2394436421'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_952487890#11_1612181372'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1132995963#0_2408027424'</span><span class="p">,</span>
+        <span class="p">...</span>
+    <span class="p">],</span>
+    <span class="s">"answer"</span><span class="p">:</span> <span class="p">[</span> <span class="c1"># RAG answer broken into sentences with each answer sentence grounding information from the index mentioned in references.
+</span>            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"The Industrial Revolution began in Britain in the mid-18th century, fueled by its abundant coal and iron resources, a large labor force, and access to capital and global trade networks."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_16_1041913392#3_1268938142'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_12_201312571#1_394396180'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_16_339852969#2_601767683'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"Technological innovations like the steam engine, telegraph, spinning jenny, and power loom dramatically increased productivity and reshaped industries."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_12_201312571#1_394396180'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_05_1682672492#12_3232855509'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"These technological breakthroughs increased productivity and transformed global transportation and communication, fueling trade and migration across continents."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_20_59107962#5_138816780'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_02_1708666011#1_2905243606'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"As fewer people were needed on farms due to mechanization, populations moved to cities for factory jobs, driving rapid urbanization and demographic shifts."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_23_564615817#13_1256293300'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_29_6222783#1_12232334'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"This urban migration led to crowded living conditions, labor exploitation, and child labor, prompting the rise of labor unions and demands for reforms."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_23_564615817#12_1256290771'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_03_1565360904#14_2631260538'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"Figures like Henry Ford played a transformative role during the Second Industrial Revolution by introducing the assembly line, which dramatically boosted production efficiency."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_05_1682672492#12_3232855509'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_03_952487890#11_1612181372'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"The technological foundation laid during this era continues to influence the modern world through innovations like robotics, automation, and immersive technologies."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_03_952676544#10_1612297487'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_24_1126649978#8_2394436421'</span><span class="p">]}</span>
+        <span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<h2 id="retrieval-augmented-generation-task-rag">Retrieval-Augmented Generation Task (RAG)</h2>
+
+<ul>
+  <li><strong>Given</strong>: Participants will be provided a list of topics and both the MS MARCO v2.1 document and MS MARCO v2.1 segment collections.</li>
+  <li><strong>Task</strong>: Return the summarized answer and ground based on information which you can either the MS MARCO v2.1 document or segment collection. Develop your own retrieval system to fetch relevant information from the MS MARCO v2.1 segment/document collection. You can use either our pre-determined segment collection or incorporate your own <strong>chunking</strong> technique with the MS MARCO v2.1 document collection. For evaluation, we ask each participant to map their chunk of segments with MS MARCO v2.1 segment collections.</li>
+  <li><strong>Notes</strong>: The RAG track is a mixture of above (R) and (AG) tracks. This setup mimics best the industrial RAG setup for the NLP+IR audience. We evaluate the summarized answer in multiple ways incorporating both grounding and evaluating fluency of the generated output.</li>
+</ul>
+
+<h3 id="input-format-topics-2">Input Format (Topics)</h3>
+
+<p>List of queries as topics as JSONL: &lt;<code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code>&gt;, with each line containing the narrative_id and 2-3 sentence long description of the topic.</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Example of `trec_rag_2025_queries.jsonl`</span>
+...
+<span class="o">{</span><span class="s2">"id"</span>: <span class="s2">"1"</span>, <span class="s2">"title"</span>: <span class="s2">"I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="o">}</span>
+<span class="o">{</span><span class="s2">"id"</span>: <span class="s2">"2"</span>, <span class="s2">"title"</span>: <span class="s2">"I'm trying to understand how prisons operate, including issues like inmate rights, rehabilitation, voting, and the impact of race and profit motives on incarceration. Can you explain how correctional facilities address mental health, discipline, and recidivism, and also discuss the ethical and legal challenges inmates face?"</span><span class="o">}</span>
+...
+</code></pre></div></div>
+
+<h3 id="input-format-documents">Input Format (Documents)</h3>
+
+<p>MS MARCO v2.1 document collection as JSONL: &lt;<code class="language-plaintext highlighter-rouge">msmarco_v2.1_doc_XX.json.gz</code>&gt;, each document is present in the JSON format on each line. The fields present for each document are:</p>
+<ul>
+  <li>docid (string): The document ID for the MS MARCO v2.1 document</li>
+  <li>url (string): The url of the document</li>
+  <li>title (string): The title of the document</li>
+  <li>headings (string): The headings available in the document</li>
+  <li>body (string): The complete text of the document</li>
+</ul>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Example of `msmarco_v2.1_doc_XX.json.gz`
+</span><span class="p">{</span>
+  <span class="s">"docid"</span><span class="p">:</span> <span class="s">"msmarco_v2.1_doc_00_378699409"</span><span class="p">,</span>
+  <span class="s">"url"</span><span class="p">:</span> <span class="s">"http://apworldipedia.com/index.php?title=AP_Worldipedia"</span><span class="p">,</span>
+  <span class="s">"title"</span><span class="p">:</span> <span class="s">"AP Worldipedia - AP Worldipedia"</span><span class="p">,</span>
+  <span class="s">"headings"</span><span class="p">:</span> <span class="s">"AP Worldipedia</span><span class="se">\n</span><span class="s">AP Worldipedia</span><span class="se">\n</span><span class="s">AP World History: Modern: Course Content</span><span class="se">\n</span><span class="s">1200 to 1450</span><span class="se">\n</span><span class="s">1450 to 1750</span><span class="se">\n</span><span class="s">1750 to 1900</span><span class="se">\n</span><span class="s">The Legacy (old) Course</span><span class="se">\n</span><span class="s">How to Write Articles</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span>
+  <span class="s">"body"</span><span class="p">:</span> <span class="s">"AP Worldipedia - AP Worldipedia</span><span class="se">\n</span><span class="s">AP Worldipedia</span><span class="se">\n</span><span class="s">From AP Worldipedia</span><span class="se">\n</span><span class="s">Jump to navigation Jump to search</span><span class="se">\n</span><span class="s">Welcome to AP Worldipedia, the free encyclopedia covering the content for Advanced Placement World History. Below are the topics on which this course is based. Each has been filled out into a narrative text with illustrative media. Although they do not necessarily follow the chronological order in which the content will be taught in class, they should be useful in summarizing the basics of the course. All questions on the AP World History test in May are built on the topics you see listed on this website.</span><span class="se">\n</span><span class="s">AP World History: Modern: Course Content</span><span class="se">\n</span><span class="s">1200 to 1450</span><span class="se">\n\n</span><span class="s">Unit 1 The Global Tapestry</span><span class="se">\n</span><span class="s">Topic 1.1 Developments in East Asia 1200 to 1450</span><span class="se">\n</span><span class="s">Topic 1.2 Developments in Dar al-Islam 1200 to 1450</span><span class="se">\n</span><span class="s">Topic 1.3 Developments in South and Southeast Asia 1200 to 1450</span><span class="se">\n</span><span class="s">Topic 1.4 State Building in the Americas</span><span class="se">\n</span><span class="s">Topic 1.5 State Building in Africa</span><span class="se">\n\n</span><span class="s">Unit 2 Networks of Exchange</span><span class="se">\n</span><span class="s">Topic 2.1 The Silk Roads</span><span class="se">\n</span><span class="s">Topic 2.2 The Mongol Empire and the Making of the Modern World</span><span class="se">\n</span><span class="s">Topic 2.3 Exchange in the Indian Ocean</span><span class="se">\n</span><span class="s">Topic 2.4 Trans-Saharan Trade Routes</span><span class="se">\n</span><span class="s">1450 to 1750</span><span class="se">\n\n</span><span class="s">Unit 3 Land-Based Empires</span><span class="se">\n</span><span class="s">Topic 3.1 Empires Expand</span><span class="se">\n</span><span class="s">Topic 3.2 Empires: Administration</span><span class="se">\n</span><span class="s">Topic 3.3 Empires: Belief Systems</span><span class="se">\n\n</span><span class="s">Unit 4 Transoceonic Interconnections</span><span class="se">\n</span><span class="s">Topic 4.1 Technological Innovations from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.2 Exploration: Causes and Events from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.3 The Columbian Exchange</span><span class="se">\n</span><span class="s">Topic 4.4 Maritime Empires Established</span><span class="se">\n</span><span class="s">Topic 4.5 Maritime Empires Maintained and Developed</span><span class="se">\n</span><span class="s">Topic 4.6 Internal and External Challenges to State Power from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.7 Changing Social Hierarchies 1450 to 1750</span><span class="se">\n</span><span class="s">1750 to 1900</span><span class="se">\n\n</span><span class="s">Unit 5 Revolutions</span><span class="se">\n</span><span class="s">Topic 5.1 The Enlightenment</span><span class="se">\n</span><span class="s">Topic 5.2 Nationalism and Revolutions</span><span class="se">\n</span><span class="s">Topic 5.3 Industrial Revolution Begins</span><span class="se">\n</span><span class="s">Topic 5.4 Industrialization Spreads</span><span class="se">\n</span><span class="s">Topic 5.5 Technology of the Industrial Age</span><span class="se">\n</span><span class="s">Topic 5.6 Industrialization: Government</span><span class="se">\u2019</span><span class="s">s Role</span><span class="se">\n</span><span class="s">Topic 5.7 Economic Developments and Innovations in the Industrial Age</span><span class="se">\n</span><span class="s">Topic 5.8 Reactions to the Industrial Economy</span><span class="se">\n</span><span class="s">Topic 5.9 Society and the Industrial Age</span><span class="se">\n\n</span><span class="s">Unit 6 Consequences of Industrialization</span><span class="se">\n</span><span class="s">Topic 4.1 Technological Innovations from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.2 Exploration: Causes and Events from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.3 The Columbian Exchange</span><span class="se">\n</span><span class="s">Topic 4.4 Maritime Empires Established</span><span class="se">\n</span><span class="s">Topic 4.5 Maritime Empires Maintained and Developed</span><span class="se">\n</span><span class="s">Topic 4.6 Internal and External Challenges to State Power from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.7 Changing Social Hierarchies 1450 to 1750</span><span class="se">\n</span><span class="s">The Legacy (old) Course</span><span class="se">\n\n</span><span class="s">Period 1: 8000 BCE to 600 BCE</span><span class="se">\n</span><span class="s">Key Concept 1.1 Big Geography and the Peopling of the Earth</span><span class="se">\n</span><span class="s">Key Concept 1.2 The Neolithic Revolution and Early Agricultural Societies</span><span class="se">\n</span><span class="s">Key Concept 1.3 The Development and Interaction of Early Agricultural, Pastoral and Urban Societies</span><span class="se">\n\n</span><span class="s">Period 4: 1450 to 1750</span><span class="se">\n</span><span class="s">Key Concept 4.1 Globalizing Networks of Communication and Exchange</span><span class="se">\n</span><span class="s">Key Concept 4.2 New Forms of Social Organization and Modes of Production</span><span class="se">\n</span><span class="s">Key Concept 4.3 State Consolidation and Imperial Expansion</span><span class="se">\n\n</span><span class="s">Period 2: 600 CE to 600 CE</span><span class="se">\n</span><span class="s">Key Concept 2.1 The Development and Codification of Religious and Cultural Traditions</span><span class="se">\n</span><span class="s">Key Concept 2.2 The Development of States and Empires</span><span class="se">\n</span><span class="s">Key Concept 2.3 Emergence of Transregional Networks of Communication and Exchange</span><span class="se">\n\n</span><span class="s">Period 5: 1750 to 1900</span><span class="se">\n</span><span class="s">Key Concept 5.1 Industrialization and Global Capitalism</span><span class="se">\n</span><span class="s">Key Concept 5.2 Imperialism and Nation-State Formation</span><span class="se">\n</span><span class="s">Key Concept 5.3 Nationalism, Revolution, and Reform</span><span class="se">\n</span><span class="s">Key Concept 5.4 Global Migration</span><span class="se">\n\n</span><span class="s">Period 3: 600 to 1450</span><span class="se">\n</span><span class="s">Key Concept 3.1 Expansion and Intensification of Communication and Exchange Networks</span><span class="se">\n</span><span class="s">Key Concept 3.2 Continuity and Innovation of State Forms and Their Interactions</span><span class="se">\n</span><span class="s">Key Concept 3.3 Increased Economic Productive Capacity and its Consequences</span><span class="se">\n\n</span><span class="s">Period 6: 1900 to Present</span><span class="se">\n</span><span class="s">Key Concept 6.1 Science and the Environment</span><span class="se">\n</span><span class="s">Key Concept 6.2 Global Conflicts and Their Consequences</span><span class="se">\n</span><span class="s">Key Concept 6.3 New Conceptualizations of Global Economy, Society, and Culture</span><span class="se">\n</span><span class="s">How to Write Articles</span><span class="se">\n</span><span class="s">How to Write in WikiText</span><span class="se">\n</span><span class="s">How to put an Image in your Article</span><span class="se">\n</span><span class="s">Grading Rubric for Writing Articles</span><span class="se">\n</span><span class="s">Note: the designations </span><span class="se">\"</span><span class="s">AP</span><span class="se">\"</span><span class="s"> and </span><span class="se">\"</span><span class="s">Advanced Placement are property of the College Board which does not endorse this website or have any connection to it.</span><span class="se">\n</span><span class="s">Retrieved from </span><span class="se">\"</span><span class="s"> http://apworldipedia.com/index.php?title=AP_Worldipedia&amp;oldid=5009 </span><span class="se">\"</span><span class="s">"</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<h3 id="input-format-segments-2">Input Format (Segments)</h3>
+
+<p>MS MARCO v2.1 segment collection as JSONL: &lt;<code class="language-plaintext highlighter-rouge">msmarco_v2.1_doc_segmented_XX.json.gz</code>&gt;, each document is present in the JSON format on each line. The fields present for each document are:</p>
+<ul>
+  <li>docid (string): The segment ID for the MS MARCO v2.1 segment (Note: ID before “#” is the mapped document ID)</li>
+  <li>url (string): The url of the segment available on the webpage (same as the document)</li>
+  <li>title (string): The title of the segment or chunk (same as the document)</li>
+  <li>headings (string): The headings available in the segment or chunk (same as the document)</li>
+  <li>segment (string): The complete text of the segment or chunk</li>
+  <li>start_char (integer): The start character of the segment or chunk in the mapped document</li>
+  <li>end_char (integer): The end character of the segment or chunk in the mapped document</li>
+</ul>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Example of `msmarco_v2.1_doc_segmented_XX.json.gz`
+</span><span class="p">...</span>
+<span class="p">{</span>
+    <span class="s">'docid'</span><span class="p">:</span> <span class="s">'msmarco_v2.1_doc_52_1274794243#7_2564847343'</span><span class="p">,</span>
+    <span class="s">'url'</span><span class="p">:</span> <span class="s">'https://www.sociologygroup.com/industrial-revolution/'</span><span class="p">,</span>
+    <span class="s">'title'</span><span class="p">:</span> <span class="s">'Industrial Revolution: Causes, Impact and Overview'</span><span class="p">,</span>
+    <span class="s">'headings'</span><span class="p">:</span> <span class="s">'Industrial Revolution: Causes, Impact and Overview</span><span class="se">\n</span><span class="s">Industrial Revolution: Causes, Impact and Overview</span><span class="se">\n</span><span class="s">Table of Contents</span><span class="se">\n</span><span class="s">HOW DID THE INDUSTRIAL REVOLUTION START</span><span class="se">\n</span><span class="s">The impacts of the Industrial Revolution</span><span class="se">\n</span><span class="s">IMPACT ON TECHNOLOGY</span><span class="se">\n</span><span class="s">IMPACT ON ECONOMY</span><span class="se">\n</span><span class="s">IMPACT ON SOCIETY</span><span class="se">\n</span><span class="s">IMPACT ON INDIAN SOCIETY</span><span class="se">\n</span><span class="s">EMERGENCE OF SOCIOLOGY AS A DISCIPLINE</span><span class="se">\n</span><span class="s">About Meera</span><span class="se">\n</span><span class="s">'</span><span class="p">,</span>
+    <span class="s">'segment'</span><span class="p">:</span> <span class="s">'It also started agricultural trading with other countries of the continent, thus leading the country into a better financial position. The rise in population also meant an increase in demand for different other goods too. The country now was demanded to produce more output from the textile industry. This led to the need for more advancement in the textile industry of Britain. The advancements that thereby occurred in the textile industry turned out to be the chief reason for the industrial revolution. Through inventions like that of ‘Flying shuttle’ and ‘Spinning Jenny’, the textile industry of Britain became immensely advanced. The increase in population gradually led to the need for more employment. Peasant who earlier worked in rural fields thus started enclosure movement, migrating to cities in search of job. As urban centres could offer better living and employment conditions, the number of people migrating to cities saw an increase, thus leading to urbanization. With better labour force and mechanization, factories grew.'</span><span class="p">,</span>
+    <span class="s">'start_char'</span><span class="p">:</span> <span class="mi">3926</span><span class="p">,</span>
+    <span class="s">'end_char'</span><span class="p">:</span> <span class="mi">4968</span>
+<span class="p">},</span>
+<span class="p">{</span>
+    <span class="s">'docid'</span><span class="p">:</span> <span class="s">'msmarco_v2.1_doc_00_378699409#2_708658780'</span><span class="p">,</span>
+    <span class="s">'url'</span><span class="p">:</span> <span class="s">'http://apworldipedia.com/index.php?title=AP_Worldipedia'</span><span class="p">,</span>
+    <span class="s">'title'</span><span class="p">:</span> <span class="s">'AP Worldipedia - AP Worldipedia'</span><span class="p">,</span>
+    <span class="s">'headings'</span><span class="p">:</span> <span class="s">'AP Worldipedia</span><span class="se">\n</span><span class="s">AP Worldipedia</span><span class="se">\n</span><span class="s">AP World History: Modern: Course Content</span><span class="se">\n</span><span class="s">1200 to 1450</span><span class="se">\n</span><span class="s">1450 to 1750</span><span class="se">\n</span><span class="s">1750 to 1900</span><span class="se">\n</span><span class="s">The Legacy (old) Course</span><span class="se">\n</span><span class="s">How to Write Articles</span><span class="se">\n</span><span class="s">'</span><span class="p">,</span>
+    <span class="s">'segment'</span><span class="p">:</span> <span class="s">'Causes and Events from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.3 The Columbian Exchange</span><span class="se">\n</span><span class="s">Topic 4.4 Maritime Empires Established</span><span class="se">\n</span><span class="s">Topic 4.5 Maritime Empires Maintained and Developed</span><span class="se">\n</span><span class="s">Topic 4.6 Internal and External Challenges to State Power from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.7 Changing Social Hierarchies 1450 to 1750</span><span class="se">\n</span><span class="s">1750 to 1900</span><span class="se">\n\n</span><span class="s">Unit 5 Revolutions</span><span class="se">\n</span><span class="s">Topic 5.1 The Enlightenment</span><span class="se">\n</span><span class="s">Topic 5.2 Nationalism and Revolutions</span><span class="se">\n</span><span class="s">Topic 5.3 Industrial Revolution Begins</span><span class="se">\n</span><span class="s">Topic 5.4 Industrialization Spreads</span><span class="se">\n</span><span class="s">Topic 5.5 Technology of the Industrial Age</span><span class="se">\n</span><span class="s">Topic 5.6 Industrialization: Government’s Role</span><span class="se">\n</span><span class="s">Topic 5.7 Economic Developments and Innovations in the Industrial Age</span><span class="se">\n</span><span class="s">Topic 5.8 Reactions to the Industrial Economy</span><span class="se">\n</span><span class="s">Topic 5.9 Society and the Industrial Age</span><span class="se">\n\n</span><span class="s">Unit 6 Consequences of Industrialization</span><span class="se">\n</span><span class="s">Topic 4.1 Technological Innovations from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.2 Exploration: Causes and Events from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.3 The Columbian Exchange</span><span class="se">\n</span><span class="s">Topic 4.4 Maritime Empires Established</span><span class="se">\n</span><span class="s">Topic 4.5 Maritime Empires Maintained and Developed</span><span class="se">\n</span><span class="s">Topic 4.6 Internal and External Challenges to State Power from 1450 to 1750</span><span class="se">\n</span><span class="s">Topic 4.7 Changing Social Hierarchies 1450 to 1750</span><span class="se">\n</span><span class="s">The Legacy (old) Course</span><span class="se">\n\n</span><span class="s">Period 1: 8000 BCE to 600 BCE</span><span class="se">\n</span><span class="s">Key Concept 1.1 Big Geography and the Peopling of the Earth</span><span class="se">\n</span><span class="s">Key Concept 1.2 The Neolithic Revolution and Early Agricultural Societies</span><span class="se">\n</span><span class="s">Key Concept 1.3 The Development and Interaction of Early Agricultural, Pastoral and Urban Societies</span><span class="se">\n\n</span><span class="s">Period 4: 1450 to 1750</span><span class="se">\n</span><span class="s">Key Concept 4.1 Globalizing Networks of Communication and Exchange</span><span class="se">\n</span><span class="s">Key Concept 4.2 New Forms of Social Organization and Modes of Production</span><span class="se">\n</span><span class="s">Key Concept 4.3 State Consolidation and Imperial Expansion</span><span class="se">\n\n</span><span class="s">Period 2: 600 CE to 600 CE</span><span class="se">\n</span><span class="s">Key Concept 2.1 The Development and Codification of Religious and Cultural Traditions</span><span class="se">\n</span><span class="s">Key Concept 2.2 The Development of States and Empires</span><span class="se">\n</span><span class="s">Key Concept 2.3 Emergence of Transregional Networks of Communication and Exchange</span><span class="se">\n\n</span><span class="s">Period 5: 1750 to 1900</span><span class="se">\n</span><span class="s">Key Concept 5.1 Industrialization and Global Capitalism</span><span class="se">\n</span><span class="s">Key Concept 5.2 Imperialism and Nation-State Formation</span><span class="se">\n</span><span class="s">Key Concept 5.3 Nationalism, Revolution, and Reform</span><span class="se">\n</span><span class="s">Key Concept 5.4 Global Migration</span><span class="se">\n\n</span><span class="s">Period 3: 600 to 1450</span><span class="se">\n</span><span class="s">Key Concept 3.1 Expansion and Intensification of Communication and Exchange Networks</span><span class="se">\n</span><span class="s">Key Concept 3.2 Continuity and Innovation of State Forms and Their Interactions</span><span class="se">\n</span><span class="s">Key Concept 3.3 Increased Economic Productive Capacity and its Consequences</span><span class="se">\n\n</span><span class="s">Period 6: 1900 to Present</span><span class="se">\n</span><span class="s">Key Concept 6.1 Science and the Environment</span><span class="se">\n</span><span class="s">Key Concept 6.2 Global Conflicts and Their Consequences</span><span class="se">\n</span><span class="s">Key Concept 6.3 New Conceptualizations of Global Economy, Society, and Culture</span><span class="se">\n</span><span class="s">How to Write Articles</span><span class="se">\n</span><span class="s">How to Write in WikiText</span><span class="se">\n</span><span class="s">How to put an Image in your Article</span><span class="se">\n</span><span class="s">Grading Rubric for Writing Articles</span><span class="se">\n</span><span class="s">Note: the designations "AP" and "Advanced Placement are property of the College Board which does not endorse this website or have any connection to it.'</span><span class="p">,</span>
+    <span class="s">'start_char'</span><span class="p">:</span> <span class="mi">1376</span><span class="p">,</span>
+    <span class="s">'end_char'</span><span class="p">:</span> <span class="mi">4212</span>
+<span class="p">},</span>
+<span class="p">...</span>
+</code></pre></div></div>
+
+<h3 id="output-format-rag-output">Output Format (RAG Output)</h3>
+<p>Output containing the following JSON information as &lt;<code class="language-plaintext highlighter-rouge">rag_output_trec_rag_2025.jsonl</code>&gt;. You can feel free to use the document collection with your own segmentation choice of yours, however, to make this collection reusable, we require the participant to map their custom chunked segments with segments available from MS MARCO V2.1 segment collection. Each line of this JSONL file contains the following entries:</p>
+
+<p>Format 1:</p>
+
+<ul>
+  <li>team_id (string) containing your team tag</li>
+  <li>run_id (string) containing your run tag</li>
+  <li>type (string) run type, manual or automatic</li>
+  <li>narrative_id (string) from the id taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code></li>
+  <li>narrative (string) the 2-3 sentence long description of the topic taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code></li>
+  <li>prompt (string, optional) contianing the detailed prompt used for response generation.</li>
+  <li>references (array) containing the ranked list of top-k segment IDs from the retrieval stage (a maximum of only 100 segments is allowed)</li>
+  <li>answer (array) containing the list of sentences (such that the total response length is less than 400 words) and citations from the <code class="language-plaintext highlighter-rouge">references</code> list. The <code class="language-plaintext highlighter-rouge">text</code> field contains the response and <code class="language-plaintext highlighter-rouge">citations</code> field contains the (zero-indexed) reference of the segment from the <code class="language-plaintext highlighter-rouge">references</code> list (sorted from highest to lowest citation support).</li>
+</ul>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span>
+    <span class="s">"metadata"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s">"team_id"</span><span class="p">:</span> <span class="s">"my-awesome-team"</span><span class="p">,</span>
+        <span class="s">"run_id"</span><span class="p">:</span> <span class="s">"my-awesome-run"</span><span class="p">,</span>
+        <span class="s">"type"</span><span class="p">:</span> <span class="s">"automatic"</span><span class="p">,</span>
+        <span class="s">"narrative_id"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="c1"># id
+</span>        <span class="s">"narrative"</span><span class="p">:</span> <span class="s">"I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="p">,</span> <span class="c1"># text query
+</span>        <span class="s">"prompt"</span><span class="p">:</span> <span class="s">"Based on trusted sources, provide a factual and comprehensive answer to the following narrative: I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="p">,</span>
+    <span class="p">},</span>
+    <span class="s">"references"</span><span class="p">:</span> <span class="p">[</span> <span class="c1"># top-k segments returned used from the retrieval step. We have k equals to 100 segments for this example.
+</span>        <span class="s">'msmarco_v2.1_doc_16_1041913392#3_1268938142'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_14_1198634226#9_2470404444'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_12_201312571#0_394394285'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_02_1169633399#2_1963227104'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_947922085#6_2108546861'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_564615817#13_1256293300'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_20_59107962#5_138816780'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1126649978#7_2394434427'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_12_201312571#1_394396180'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_564615817#12_1256290771'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_13_730347647#3_1661787859'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_952676544#10_1612297487'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_02_1708666011#1_2905243606'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_29_6222783#1_12232334'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_1565360904#14_2631260538'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_16_339852969#2_601767683'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_05_1682672492#12_3232855509'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1126649978#8_2394436421'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_952487890#11_1612181372'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1132995963#0_2408027424'</span><span class="p">,</span>
+        <span class="p">...</span>
+    <span class="p">],</span>
+    <span class="s">"answer"</span><span class="p">:</span> <span class="p">[</span> <span class="c1"># RAG answer broken into sentences with each answer sentence grounding information from the index mentioned in references.
+</span>            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"The Industrial Revolution began in Britain in the mid-18th century, fueled by its abundant coal and iron resources, a large labor force, and access to capital and global trade networks."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">15</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"Technological innovations like the steam engine, telegraph, spinning jenny, and power loom dramatically increased productivity and reshaped industries."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">8</span><span class="p">,</span> <span class="mi">16</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"These technological breakthroughs increased productivity and transformed global transportation and communication, fueling trade and migration across continents."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">6</span><span class="p">,</span> <span class="mi">12</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"As fewer people were needed on farms due to mechanization, populations moved to cities for factory jobs, driving rapid urbanization and demographic shifts."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">5</span><span class="p">,</span> <span class="mi">13</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"This urban migration led to crowded living conditions, labor exploitation, and child labor, prompting the rise of labor unions and demands for reforms."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">9</span><span class="p">,</span> <span class="mi">14</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"Figures like Henry Ford played a transformative role during the Second Industrial Revolution by introducing the assembly line, which dramatically boosted production efficiency."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">16</span><span class="p">,</span> <span class="mi">18</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"The technological foundation laid during this era continues to influence the modern world through innovations like robotics, automation, and immersive technologies."</span><span class="p">,</span> <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="mi">11</span><span class="p">,</span> <span class="mi">17</span><span class="p">]}</span>
+        <span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<p>Format 2 (similar to other tracks):</p>
+
+<ul>
+  <li>team_id (string) containing your team tag</li>
+  <li>run_id (string) containing your run tag</li>
+  <li>type (string) run type, manual or automatic</li>
+  <li>narrative_id (string) from the id taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code></li>
+  <li>narrative (string) the 2-3 sentence long description of the topic taken from <code class="language-plaintext highlighter-rouge">trec_rag_2025_queries.jsonl</code></li>
+  <li>prompt (string, optional) contianing the detailed prompt used for response generation.</li>
+  <li>references (array) containing the ranked list of top-k segment IDs from the retrieval stage (a maximum of only 100 segments is allowed)</li>
+  <li>answer (array) containing the list of sentences (such that the total response length is less than 400 words) and citations from the <code class="language-plaintext highlighter-rouge">references</code> list. The <code class="language-plaintext highlighter-rouge">text</code> field contains the response and <code class="language-plaintext highlighter-rouge">citations</code> field contains the ID of the segment (sorted from highest to lowest citation support).</li>
+</ul>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span>
+    <span class="s">"metadata"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s">"team_id"</span><span class="p">:</span> <span class="s">"my-awesome-team"</span><span class="p">,</span>
+        <span class="s">"run_id"</span><span class="p">:</span> <span class="s">"my-awesome-run"</span><span class="p">,</span>
+        <span class="s">"type"</span><span class="p">:</span> <span class="s">"automatic"</span><span class="p">,</span>
+        <span class="s">"narrative_id"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="c1"># id
+</span>        <span class="s">"narrative"</span><span class="p">:</span> <span class="s">"I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="p">,</span> <span class="c1"># text query
+</span>        <span class="s">"prompt"</span><span class="p">:</span> <span class="s">"Based on trusted sources, provide a factual and comprehensive answer to the following narrative: I'm trying to understand how the Industrial Revolution began, what caused it, and how it changed societies, economies, and populations in different countries. I'm also interested in the roles of key figures like Henry Ford, the impact of technological advancements, and how industrialization connects to topics like urbanization, migration, and modern innovations such as robotics and extended reality."</span><span class="p">,</span>
+    <span class="p">},</span>
+    <span class="s">"references"</span><span class="p">:</span> <span class="p">[</span> <span class="c1"># top-k segments returned used from the retrieval step. We have k equals to 100 segments for this example.
+</span>        <span class="s">'msmarco_v2.1_doc_16_1041913392#3_1268938142'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_14_1198634226#9_2470404444'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_12_201312571#0_394394285'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_02_1169633399#2_1963227104'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_947922085#6_2108546861'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_564615817#13_1256293300'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_20_59107962#5_138816780'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1126649978#7_2394434427'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_12_201312571#1_394396180'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_23_564615817#12_1256290771'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_13_730347647#3_1661787859'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_952676544#10_1612297487'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_02_1708666011#1_2905243606'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_29_6222783#1_12232334'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_1565360904#14_2631260538'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_16_339852969#2_601767683'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_05_1682672492#12_3232855509'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1126649978#8_2394436421'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_03_952487890#11_1612181372'</span><span class="p">,</span>
+        <span class="s">'msmarco_v2.1_doc_24_1132995963#0_2408027424'</span><span class="p">,</span>
+        <span class="p">...</span>
+    <span class="p">],</span>
+    <span class="s">"answer"</span><span class="p">:</span> <span class="p">[</span> <span class="c1"># RAG answer broken into sentences with each answer sentence grounding information from the index mentioned in references.
+</span>            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"The Industrial Revolution began in Britain in the mid-18th century, fueled by its abundant coal and iron resources, a large labor force, and access to capital and global trade networks."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_16_1041913392#3_1268938142'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_12_201312571#1_394396180'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_16_339852969#2_601767683'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"Technological innovations like the steam engine, telegraph, spinning jenny, and power loom dramatically increased productivity and reshaped industries."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_12_201312571#1_394396180'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_05_1682672492#12_3232855509'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"These technological breakthroughs increased productivity and transformed global transportation and communication, fueling trade and migration across continents."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_20_59107962#5_138816780'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_02_1708666011#1_2905243606'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"As fewer people were needed on farms due to mechanization, populations moved to cities for factory jobs, driving rapid urbanization and demographic shifts."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_23_564615817#13_1256293300'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_29_6222783#1_12232334'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"This urban migration led to crowded living conditions, labor exploitation, and child labor, prompting the rise of labor unions and demands for reforms."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_23_564615817#12_1256290771'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_03_1565360904#14_2631260538'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"Figures like Henry Ford played a transformative role during the Second Industrial Revolution by introducing the assembly line, which dramatically boosted production efficiency."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_05_1682672492#12_3232855509'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_03_952487890#11_1612181372'</span><span class="p">]},</span> 
+            <span class="p">{</span><span class="s">"text"</span><span class="p">:</span> <span class="s">"The technological foundation laid during this era continues to influence the modern world through innovations like robotics, automation, and immersive technologies."</span><span class="p">,</span> 
+            <span class="s">"citations"</span><span class="p">:</span> <span class="p">[</span><span class="s">'msmarco_v2.1_doc_03_952676544#10_1612297487'</span><span class="p">,</span> <span class="s">'msmarco_v2.1_doc_24_1126649978#8_2394436421'</span><span class="p">]}</span>
+        <span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<p>You can find baseline end-to-end RAG systems for the development sets leveraging Anserini, RankLLM, and Ragnarök <a href="https://github.com/castorini/ragnarok/blob/main/docs/rag25.md">here</a>!</p>
+
+<h2 id="next-steps">Next Steps</h2>
+
+<p>We encourage participants to start encoding the MS MARCO V2.1 segment corpus (120+ million) using their favourite retrieval system.
+We will soon release the test topics.</p>
+
+<p>We encourage the community to provide us with constructive feedback regarding any task, or require us to further clarify any task.
+Please feel free to reach out to us via Twitter/Slack!</p>
+
+<p><em>The TREC RAG Organizers Send Their Regards.</em></p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+  
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/trec-rag.github.io/tags/#guidelines" class="page__taxonomy-item p-category" rel="tag">Guidelines</a><span class="sep">, </span>
+    
+      <a href="/trec-rag.github.io/tags/#tasks" class="page__taxonomy-item p-category" rel="tag">Tasks</a><span class="sep">, </span>
+    
+      <a href="/trec-rag.github.io/tags/#trec-2025" class="page__taxonomy-item p-category" rel="tag">TREC 2025</a>
+    
+    </span>
+  </p>
+
+
+
+
+  
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/trec-rag.github.io/categories/#annoucements" class="page__taxonomy-item p-category" rel="tag">Annoucements</a>
+    
+    </span>
+  </p>
+
+
+        
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2025-06-26T20:00:00-04:00">June 26, 2025</time></p>
+
+      </footer>
+
+      <section class="page__share">
+  
+    <h4 class="page__share-title">Share on</h4>
+  
+
+  <a href="https://twitter.com/intent/tweet?via=TREC_RAG&text=TREC+2025+RAG+Track+Guidelines%20%2Ftrec-rag.github.io%2Fannoucements%2F2025-track-guidelines%2F" class="btn btn--twitter" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Twitter"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span> Twitter</span></a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=%2Ftrec-rag.github.io%2Fannoucements%2F2025-track-guidelines%2F" class="btn btn--facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook"><i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span></a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=%2Ftrec-rag.github.io%2Fannoucements%2F2025-track-guidelines%2F" class="btn btn--linkedin" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span></a>
+</section>
+
+
+      
+  <nav class="pagination">
+    
+      <a href="/trec-rag.github.io/annoucements/2025-timeline/" class="pagination--pager" title="TREC 2025 RAG Timeline
+">Previous</a>
+    
+    
+      <a href="/trec-rag.github.io/annoucements/2025-topics-released/" class="pagination--pager" title="TREC 2025 RAG Topics Released
+">Next</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    <div class="page__related">
+      <h2 class="page__related-title">You may also enjoy</h2>
+      <div class="grid__wrapper">
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-baselines/" rel="permalink">TREC 2025 RAG Baselines and validator script
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">TREC 2025 RAG - AG input, baseline runs, validator scripts
+
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-topics-released/" rel="permalink">TREC 2025 RAG Topics Released
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">The TREC 2025 RAG Competition is Now Live!
+
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-timeline/" rel="permalink">TREC 2025 RAG Timeline
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">
+  Version 1.0. Last Updated: July 23, 2024
+
+
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-rag25-corpus/" rel="permalink">TREC 2025 RAG Corpus
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">For TREC 2025, we continue to utilize the MS MARCO V2.1 document corpus and its segmented counterpart, as introduced in TREC 2024. This version addresses ded...</p>
+  </article>
+</div>
+
+        
+      </div>
+    </div>
+  
+  
+</div>
+
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        <div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://huggingface.co/TREC-RAG" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-database" aria-hidden="true"></i> Dataset</a></li>
+        
+      
+        
+          <li><a href="https://groups.google.com/g/trec-rag-2026-participants" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i> Mailing List</a></li>
+        
+      
+        
+          <li><a href="https://twitter.com/TREC_RAG" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+        
+      
+        
+          <li><a href="https://github.com/TREC-RAG" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+      
+        
+      
+    
+
+    
+      <li><a href="/trec-rag.github.io/feed.xml"><i class="fas fa-fw fa-rss-square" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+<div class="page__footer-copyright">&copy; 2026 TREC Retrieval-Augmented Generation (RAG) Track. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/trec-rag.github.io/assets/js/main.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>

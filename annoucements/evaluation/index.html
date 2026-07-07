@@ -1,0 +1,732 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
+  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>TREC 2024 RAG Evaluation Overview - TREC RAG</title>
+<meta name="description" content="Version 1.0. Last Updated: July 25, 2024">
+
+
+  <meta name="author" content="TREC RAG 2026">
+  
+  <meta property="article:author" content="TREC RAG 2026">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TREC RAG">
+<meta property="og:title" content="TREC 2024 RAG Evaluation Overview">
+<meta property="og:url" content="/trec-rag.github.io/annoucements/evaluation/">
+
+
+  <meta property="og:description" content="Version 1.0. Last Updated: July 25, 2024">
+
+
+
+
+
+  <meta name="twitter:site" content="@TREC_RAG">
+  <meta name="twitter:title" content="TREC 2024 RAG Evaluation Overview">
+  <meta name="twitter:description" content="Version 1.0. Last Updated: July 25, 2024">
+  <meta name="twitter:url" content="/trec-rag.github.io/annoucements/evaluation/">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+  
+
+  
+
+
+
+  <meta property="article:published_time" content="2024-07-25T07:00:00-04:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="/trec-rag.github.io/annoucements/evaluation/">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "Person",
+      "name": "TREC Retrieval-Augmented Generation (RAG) Track",
+      "url": "/trec-rag.github.io/"
+    
+  }
+</script>
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/trec-rag.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="TREC RAG Feed">
+
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/trec-rag.github.io/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+
+<!-- Mathjax Support -->
+<script type="text/javascript" async
+  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML">
+</script>
+
+
+
+    <!-- start custom head snippets -->
+
+<!-- insert favicons. use https://realfavicongenerator.net/ -->
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body class="layout--single wide">
+    <nav class="skip-links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+<div class="masthead">
+  <div class="rag-topbar" aria-label="TREC RAG participant links">
+    <div class="rag-topbar__inner">
+      <a href="https://github.com/TREC-RAG/trec-rag-data/tree/main/trec-rag-2026/test-data">Official TREC RAG 2026 test topics are available.</a>
+      <a href="https://groups.google.com/g/trec-rag-2026-participants">Join the participant mailing list →</a>
+    </div>
+  </div>
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        
+          <a class="site-logo" href="/trec-rag.github.io/"><img src="/trec-rag.github.io/assets/images/trec-rag-2026-logo.svg" alt="TREC RAG 2026"></a>
+        
+        <a class="site-title" href="/trec-rag.github.io/">
+          TREC RAG 2026
+          <span class="site-subtitle">Retrieval-Augmented Generation Track</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/">Home</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/categories/">Categories</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/tags/">Tags</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/trec24/">TREC 2024</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/trec25/">TREC 2025</a>
+            </li></ul>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+<div id="main" role="main">
+  
+  <div class="sidebar sticky">
+  
+
+
+
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+      
+      
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="/trec-rag.github.io/">
+        <img src="/trec-rag.github.io/assets/images/trec-rag-2026-logo.svg" alt="TREC RAG 2026" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="/trec-rag.github.io/" itemprop="url">TREC RAG 2026</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Retrieval-Augmented Generation Track</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+
+      
+        
+          
+        
+          
+            <li><a href="https://twitter.com/TREC_RAG" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i><span class="label">Twitter</span></a></li>
+          
+        
+          
+        
+          
+            <li><a href="https://github.com/TREC-RAG" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://github.com/TREC-RAG/trec-rag-data/tree/main" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fas fa-fw fa-database" aria-hidden="true"></i><span class="label">Dataset</span></a></li>
+          
+        
+          
+            <li><a href="https://discord.gg/HkW7j3Qwb" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-discord" aria-hidden="true"></i><span class="label">Discord</span></a></li>
+          
+        
+          
+            <li><a href="https://groups.google.com/g/trec-rag-2026-participants" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i><span class="label">Mailing List</span></a></li>
+          
+        
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="TREC 2024 RAG Evaluation Overview">
+    <meta itemprop="description" content="  Version 1.0. Last Updated: July 25, 2024">
+    <meta itemprop="datePublished" content="2024-07-25T07:00:00-04:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="/trec-rag.github.io/annoucements/evaluation/" class="u-url" itemprop="url">TREC 2024 RAG Evaluation Overview
+</a>
+          </h1>
+          
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          3 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+        <blockquote>
+  <p>Version 1.0. Last Updated: July 25, 2024</p>
+</blockquote>
+
+<h1 id="an-overview-of-the-trec-2024-rag-evaluation-procedure">An Overview of the TREC 2024 RAG Evaluation Procedure</h1>
+
+<p><img src="/trec-rag.github.io/assets/images/evaluation_flow_public.jpg" alt="Evaluation Procedure" class="align-center" /></p>
+
+<p>This year at the TREC 2024 Retrieval-Augmented Generation (RAG) Track, we plan to follow the evaluation pipeline in Figure 1. The top half of the workflow focuses on constructing “<em>ground truth</em>” information nuggets, whereas the bottom half focuses on evaluating systems’ answers based on the information nuggets. Below is an overview of each step of the pipeline:</p>
+
+<h2 id="stage-1-relevance-assessment">Stage 1: Relevance Assessment</h2>
+
+<p><strong>Topic Selection and Creation:</strong> The process begins with collecting responses from participants submitted to the Retrieval (R) and the Augmented-Generation (AG/RAG) tracks. The segments (or document chunks) and RAG answers provided by all the participants will be used for creating the pools for assessment, based on submission priority and availability of assessors.</p>
+
+<p><strong>Relevance Assessment (Automatic):</strong> The next step involves assessing the relevance of the pooled segments concerning the input topic (query). As the first step, we utilize various relevance estimators based on UMBRELA [1] and beyond to assess the relevance scores of each topic-segment pair. We construct the “Auto Qrels” after completing our automatic relevance assessment.</p>
+
+<p><strong>Relevance Assessment (Manual):</strong> After the automatic scoring, an additional manual assessment using human annotators is performed to refine the assigned relevance scores. We construct the “Post-Edited Qrels” which will be used for the Retrieval (R) task evaluation.</p>
+
+<p>[1] Upadhyay et al. “UMBRELA: UMbrela is the (Open-Source Reproduction of the) Bing RELevance Assessor.” <a href="https://arxiv.org/abs/2406.06519">https://arxiv.org/abs/2406.06519</a>.</p>
+
+<hr />
+<h2 id="stage-2-nugget-curation">Stage 2: Nugget Curation</h2>
+
+<p><strong>Nugget Creation (Automatic):</strong> Using the relevant pooled segments for each input topic, an automatic nugget creation (or nuggetization) process leveraging LLMs to generate multiple few-word to sentence-long nuggets containing factual information relevant to the input topic. The “Auto Nuggets” list is constructed for every topic selected. These nuggets will be grounded in the corpus and span all crucial facts that an RAG answer should cover. These “Auto Nuggets” also include a binary score of vitality (‘okay’ or ‘vital’).</p>
+
+<p><strong>Nuggets Revisions (Manual):</strong> The “Auto Nuggets” list is provided to the annotators for further refinement. The annotator will cover each nugget in the list and determine its relevance to the input topic. The annotators can delete, edit, or even add new human-generated nuggets to the nugget list. After the revision round, we construct a “Post-Edited Nuggets” list which will be used for nugget-based evaluation of the AG/RAG tracks.</p>
+
+<hr />
+<h2 id="stage-3-support-fluency--nugget-assessment">Stage 3: Support, Fluency &amp; Nugget Assessment</h2>
+
+<p><strong>RAG/AG Answers:</strong> After successfully generating the information nuggets and lists of relevant documents, we evaluate each participant’s RAG/AG answers using three independent evaluation metrics: (i) Support, (ii) Fluency, and (iii) Nugget assignment. Each RAG answer is broken into sentences with each sentence containing citations to retrieved segments.</p>
+
+<p><strong>Support Assessment (Automatic):</strong> The support assessment evaluates every sentence mentioned in the answer. Every sentence is first evaluated automatically using an LLM for providing any specific information requiring a citation, or if the sentence is a generic sentence requiring no citation. Next, for sentences containing citations, each sentence is evaluated for how well it is supported by its associated cited segments. We categorize support on a scale of 0-2: no, partial, or full support.</p>
+
+<p><strong>Support Assessment (Manual):</strong> The support assessment identical to the automatic stage is evaluated using a human assessor. Every sentence is judged using a human annotator to check whether the sentence requires a citation or not. Further, for sentences requiring citation, we ask each annotator to judge whether each sentence present within the RAG answer contributes no, partial, or full support for its associated cited segments.</p>
+
+<p><strong>Fluency Assessment (Automatic):</strong> The fluency assessment evaluates whether each RAG answer is fluent and cohesive. We automatically compute fluency by using the input topic and the complete RAG answer, where the LLM will score fluency.</p>
+
+<p><strong>Nugget Assessment (Automatic):</strong> The automatic nugget assessment evaluates the complete RAG response and checks for how many nuggets from the list are present within the answer. Note that we use an LLM for evaluation, not heuristic metrics like BLEU which compute the word overlap. The automatic nugget assessment computes an assignment score akin to that described in support assessment, where the nugget is either not supported by the answer, partially supported, or fully supported.</p>
+
+<p><strong>Nugget Assessment (Manual):</strong> The manual nugget assessment is a process identical to the automatic nugget assessment. We ask the assessor to manually assess how well each nugget in the Post-Edited Nuggets list is covered within the RAG answer.</p>
+
+<hr />
+<h2 id="stage-x-and-everything-else-under-the-sun">Stage X: And everything else under the sun</h2>
+
+<p>While the above stages will likely be what we are constrained to with NIST assessors in the loop, we would like to also evaluate other aspects of RAG answers. This could be hallucination rates, contradictions across answer sentences, pairwise evaluation, etc. Anything else you’d like to see? Reach out!</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+  
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/trec-rag.github.io/tags/#evaluation" class="page__taxonomy-item p-category" rel="tag">Evaluation</a><span class="sep">, </span>
+    
+      <a href="/trec-rag.github.io/tags/#guidelines" class="page__taxonomy-item p-category" rel="tag">Guidelines</a><span class="sep">, </span>
+    
+      <a href="/trec-rag.github.io/tags/#trec-2024" class="page__taxonomy-item p-category" rel="tag">TREC 2024</a>
+    
+    </span>
+  </p>
+
+
+
+
+  
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/trec-rag.github.io/categories/#annoucements" class="page__taxonomy-item p-category" rel="tag">Annoucements</a>
+    
+    </span>
+  </p>
+
+
+        
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2024-07-25T07:00:00-04:00">July 25, 2024</time></p>
+
+      </footer>
+
+      <section class="page__share">
+  
+    <h4 class="page__share-title">Share on</h4>
+  
+
+  <a href="https://twitter.com/intent/tweet?via=TREC_RAG&text=TREC+2024+RAG+Evaluation+Overview%20%2Ftrec-rag.github.io%2Fannoucements%2Fevaluation%2F" class="btn btn--twitter" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Twitter"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span> Twitter</span></a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=%2Ftrec-rag.github.io%2Fannoucements%2Fevaluation%2F" class="btn btn--facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook"><i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span></a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=%2Ftrec-rag.github.io%2Fannoucements%2Fevaluation%2F" class="btn btn--linkedin" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span></a>
+</section>
+
+
+      
+  <nav class="pagination">
+    
+      <a href="/trec-rag.github.io/annoucements/2024-track-guidelines/" class="pagination--pager" title="TREC 2024 RAG Track Guidelines
+">Previous</a>
+    
+    
+      <a href="/trec-rag.github.io/annoucements/2024-topics-released/" class="pagination--pager" title="TREC 2024 RAG Topics Released
+">Next</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    <div class="page__related">
+      <h2 class="page__related-title">You may also enjoy</h2>
+      <div class="grid__wrapper">
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-baselines/" rel="permalink">TREC 2025 RAG Baselines and validator script
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">TREC 2025 RAG - AG input, baseline runs, validator scripts
+
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-topics-released/" rel="permalink">TREC 2025 RAG Topics Released
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">The TREC 2025 RAG Competition is Now Live!
+
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-track-guidelines/" rel="permalink">TREC 2025 RAG Track Guidelines
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          35 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">
+  Version 2.0. Last Updated: Aug 13, 2025
+
+
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-timeline/" rel="permalink">TREC 2025 RAG Timeline
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">
+  Version 1.0. Last Updated: July 23, 2024
+
+
+</p>
+  </article>
+</div>
+
+        
+      </div>
+    </div>
+  
+  
+</div>
+
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        <div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://huggingface.co/TREC-RAG" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-database" aria-hidden="true"></i> Dataset</a></li>
+        
+      
+        
+          <li><a href="https://groups.google.com/g/trec-rag-2026-participants" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i> Mailing List</a></li>
+        
+      
+        
+          <li><a href="https://twitter.com/TREC_RAG" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+        
+      
+        
+          <li><a href="https://github.com/TREC-RAG" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+      
+        
+      
+    
+
+    
+      <li><a href="/trec-rag.github.io/feed.xml"><i class="fas fa-fw fa-rss-square" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+<div class="page__footer-copyright">&copy; 2026 TREC Retrieval-Augmented Generation (RAG) Track. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/trec-rag.github.io/assets/js/main.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>

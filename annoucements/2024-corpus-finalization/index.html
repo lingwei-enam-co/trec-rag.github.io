@@ -1,0 +1,920 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
+  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>TREC 2024 RAG Corpus - TREC RAG</title>
+<meta name="description" content="We are happy to introduce the MS MARCO V2.1 document corpus and its segmented version for this year’s TREC RAG Track!">
+
+
+  <meta name="author" content="TREC RAG 2026">
+  
+  <meta property="article:author" content="TREC RAG 2026">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TREC RAG">
+<meta property="og:title" content="TREC 2024 RAG Corpus">
+<meta property="og:url" content="/trec-rag.github.io/annoucements/2024-corpus-finalization/">
+
+
+  <meta property="og:description" content="We are happy to introduce the MS MARCO V2.1 document corpus and its segmented version for this year’s TREC RAG Track!">
+
+
+
+
+
+  <meta name="twitter:site" content="@TREC_RAG">
+  <meta name="twitter:title" content="TREC 2024 RAG Corpus">
+  <meta name="twitter:description" content="We are happy to introduce the MS MARCO V2.1 document corpus and its segmented version for this year’s TREC RAG Track!">
+  <meta name="twitter:url" content="/trec-rag.github.io/annoucements/2024-corpus-finalization/">
+
+  
+    <meta name="twitter:card" content="summary">
+    
+  
+
+  
+
+
+
+  <meta property="article:published_time" content="2024-04-18T04:00:00-04:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="/trec-rag.github.io/annoucements/2024-corpus-finalization/">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "Person",
+      "name": "TREC Retrieval-Augmented Generation (RAG) Track",
+      "url": "/trec-rag.github.io/"
+    
+  }
+</script>
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+  <link href="/trec-rag.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="TREC RAG Feed">
+
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/trec-rag.github.io/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+
+<!-- Mathjax Support -->
+<script type="text/javascript" async
+  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML">
+</script>
+
+
+
+    <!-- start custom head snippets -->
+
+<!-- insert favicons. use https://realfavicongenerator.net/ -->
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body class="layout--single wide">
+    <nav class="skip-links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    
+
+<div class="masthead">
+  <div class="rag-topbar" aria-label="TREC RAG participant links">
+    <div class="rag-topbar__inner">
+      <a href="https://github.com/TREC-RAG/trec-rag-data/tree/main/trec-rag-2026/test-data">Official TREC RAG 2026 test topics are available.</a>
+      <a href="https://groups.google.com/g/trec-rag-2026-participants">Join the participant mailing list →</a>
+    </div>
+  </div>
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        
+          <a class="site-logo" href="/trec-rag.github.io/"><img src="/trec-rag.github.io/assets/images/trec-rag-2026-logo.svg" alt="TREC RAG 2026"></a>
+        
+        <a class="site-title" href="/trec-rag.github.io/">
+          TREC RAG 2026
+          <span class="site-subtitle">Retrieval-Augmented Generation Track</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/">Home</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/categories/">Categories</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/tags/">Tags</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/trec24/">TREC 2024</a>
+            </li><li class="masthead__menu-item">
+              <a href="/trec-rag.github.io/trec25/">TREC 2025</a>
+            </li></ul>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+<div id="main" role="main">
+  
+  <div class="sidebar sticky">
+  
+
+
+
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+  
+    
+    
+      
+      
+
+
+<div itemscope itemtype="https://schema.org/Person" class="h-card">
+
+  
+    <div class="author__avatar">
+      <a href="/trec-rag.github.io/">
+        <img src="/trec-rag.github.io/assets/images/trec-rag-2026-logo.svg" alt="TREC RAG 2026" itemprop="image" class="u-photo">
+      </a>
+    </div>
+  
+
+  <div class="author__content">
+    <h3 class="author__name p-name" itemprop="name">
+      <a class="u-url" rel="me" href="/trec-rag.github.io/" itemprop="url">TREC RAG 2026</a>
+    </h3>
+    
+      <div class="author__bio p-note" itemprop="description">
+        <p>Retrieval-Augmented Generation Track</p>
+
+      </div>
+    
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      
+
+      
+        
+          
+        
+          
+            <li><a href="https://twitter.com/TREC_RAG" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i><span class="label">Twitter</span></a></li>
+          
+        
+          
+        
+          
+            <li><a href="https://github.com/TREC-RAG" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
+          
+        
+          
+            <li><a href="https://github.com/TREC-RAG/trec-rag-data/tree/main" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fas fa-fw fa-database" aria-hidden="true"></i><span class="label">Dataset</span></a></li>
+          
+        
+          
+            <li><a href="https://discord.gg/HkW7j3Qwb" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-discord" aria-hidden="true"></i><span class="label">Discord</span></a></li>
+          
+        
+          
+            <li><a href="https://groups.google.com/g/trec-rag-2026-participants" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i><span class="label">Mailing List</span></a></li>
+          
+        
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      
+
+      <!--
+  <li>
+    <a href="http://link-to-whatever-social-network.com/user/" itemprop="sameAs" rel="nofollow noopener noreferrer me">
+      <i class="fas fa-fw" aria-hidden="true"></i> Custom Social Profile Link
+    </a>
+  </li>
+-->
+    </ul>
+  </div>
+</div>
+
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="TREC 2024 RAG Corpus">
+    <meta itemprop="description" content="We are happy to introduce the MS MARCO V2.1 document corpus and its segmented version for this year’s TREC RAG Track!">
+    <meta itemprop="datePublished" content="2024-04-18T04:00:00-04:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="/trec-rag.github.io/annoucements/2024-corpus-finalization/" class="u-url" itemprop="url">TREC 2024 RAG Corpus
+</a>
+          </h1>
+          
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          8 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+        <p>We are happy to introduce the MS MARCO V2.1 document corpus and its <em>segmented version</em> for this year’s TREC RAG Track!</p>
+
+<h2 id="ms-marco-v21-document-corpus">MS MARCO V2.1 Document Corpus</h2>
+<p>The MS MARCO V2.1 document corpus has been cleaned following some deduping from the MS MARCO V2 document corpus. Our initial plan was to utilize the MS MARCO V2 passage corpus. However, Community feedback (<a href="https://twitter.com/TREC_RAG/status/1772324651659636781">Twitter post</a>) and discussions with Jeff Dalton influenced us to reconsider our option. A notable concern with the original corpus (MS MARCO V2) was the presence of duplicate passages, making evaluation harder (more holes, inconsistencies, etc.). Additionally, with passages, important considerations like length, chunking, etc. are not explored while they could be important to both researchers and practitioners. Note that for the filtered corpus, we applied an additional <code class="language-plaintext highlighter-rouge">body = body.strip()</code> step to allow for <em>precise</em> <code class="language-plaintext highlighter-rouge">start_char</code> and <code class="language-plaintext highlighter-rouge">end_char</code> calculation such that we could match the segments from the MS MARCO V2 corpus exactly (these fields are missing in the V2 corpus). The other fields have not been changed from the MS MARCO V2 document corpus except the document identifier which we modified to keep the original meaning (JSONL file and start position byte offset, more on this later). The new corpus has 10,960,555 documents compared to the original which had 11,959,635 documents.</p>
+
+<h3 id="document-format">Document Format</h3>
+<p>Each MS MARCO V2.1 document has five fields:</p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">docid</code> which contains the unique document identifier</li>
+  <li><code class="language-plaintext highlighter-rouge">url</code> of the MS MARCO V2.1 document</li>
+  <li><code class="language-plaintext highlighter-rouge">title</code> which denotes the title of the MS MARCO V2.1 document</li>
+  <li><code class="language-plaintext highlighter-rouge">headings</code> which contains each subheading of the MS MARCO V2.1 document</li>
+  <li><code class="language-plaintext highlighter-rouge">body</code> contains the body text of the MS MARCO V2.1 document</li>
+</ul>
+
+<h3 id="example">Example</h3>
+<p>Below is an example of a document from the MS MARCO V2.1 document corpus:</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span>
+ <span class="s">'docid'</span><span class="p">:</span> <span class="s">'msmarco_v2.1_doc_29_677149'</span><span class="p">,</span>
+ <span class="s">'url'</span><span class="p">:</span> <span class="s">'https://studyelectrical.com/2019/07/aeolian-vibration-of-transmission-conductors.html'</span><span class="p">,</span> 
+ <span class="s">'title'</span><span class="p">:</span> <span class="s">'Aeolian Vibration of Transmission Conductors'</span><span class="p">,</span> 
+ <span class="s">'headings'</span><span class="p">:</span> <span class="s">'Aeolian Vibration of Transmission Conductors</span><span class="se">\n</span><span class="s">Aeolian Vibration of Transmission Conductors</span><span class="se">\n</span><span class="s">What is Aeolian Vibration?</span><span class="se">\n</span><span class="s">Wind causes a variety of motions on transmission line conductors. Important among them are</span><span class="se">\n</span><span class="s">How Aeolian Vibration Occurs?</span><span class="se">\n</span><span class="s">Theory/Mechanism of Aeolian Vibration</span><span class="se">\n</span><span class="s">Factors Affecting Aeolian Vibration</span><span class="se">\n</span><span class="s">Effects of Aeolian Vibration</span><span class="se">\n</span><span class="s">Aeolian Vibration Damping Devices</span><span class="se">\n</span><span class="s">'</span><span class="p">,</span> 
+ <span class="s">'body'</span><span class="p">:</span> <span class="s">"Aeolian Vibration of Transmission Conductors</span><span class="se">\n</span><span class="s">Aeolian Vibration of Transmission Conductors</span><span class="se">\n</span><span class="s">Categories Uncategorized</span><span class="se">\n</span><span class="s">Table of Contents</span><span class="se">\n</span><span class="s">What is Aeolian Vibration?</span><span class="se">\n</span><span class="s">How Aeolian Vibration Occurs?</span><span class="se">\n</span><span class="s">Theory/Mechanism of Aeolian Vibration</span><span class="se">\n</span><span class="s">Factors Affecting Aeolian Vibration</span><span class="se">\n</span><span class="s">Effects of Aeolian Vibration [...] These motions are generally characterized as low frequency and high amplitude. If these motions are not controlled, they can produce damage to the conductor and other elements in the transmission system.</span><span class="se">\n</span><span class="s">Aeolian vibration, on the other hand, is associated with smooth non-turbulent winds in the range of 2 MPH (miles per hour) to 15 MPH and can occur on a daily basis. Aeolian vibration is characterized by high frequency and low amplitude motion.</span><span class="se">\n</span><span class="s">This article describes the theory and mechanism of aeolian vibration, effects of aeolian vibration and different dampers used to reduce the harmfull effect of aeolian vibration.</span><span class="se">\n</span><span class="s">How Aeolian Vibration Occurs?</span><span class="se">\n</span><span class="s">Aeolian vibrations occur when a smooth wind flow of 2 to 15 mph (1 to 7 m/s) interacts a conductor.</span><span class="se">\n</span><span class="s">When this happens, air accelerates to go around the conductor and then separates behind it as seen in Figure below.</span><span class="se">\n</span><span class="s">Vortex formation and Aeolian Vibration occurring in a Transmission Line</span><span class="se">\n</span><span class="s">This motion creates a low-pressure region at the opposite side of the conductor and the air shows a tendency to move</span><span class="se">\n</span><span class="s">into this vacuum zone. This is the vortex shedding action that creates an alternating pressure imbalance causing the conductor to move up and down at a ninety-degree angle to the flow direction. [...] Spring-piston dampers, pneumatic dampers, and Stockbridge dampers are classified as the tuned dampers which are effective when their natural frequency coincide with the excitation frequency of the conductor.</span><span class="se">\n</span><span class="s">Unlike the spring-piston dampers and the pneumatic dampers, the Stockbridge dampers can be tuned to be effective over a wide range of frequency and they can dissipate vibrations in any directions.</span><span class="se">\n</span><span class="s">Tesla is an Electrical Engineer, Physicist and an Inventor in making. He is a good writer and author of many courses and articles published in this site."</span>
+<span class="p">}</span>
+</code></pre></div></div>
+
+<p>Consider the document above, the <code class="language-plaintext highlighter-rouge">docid</code> <code class="language-plaintext highlighter-rouge">msmarco_v2.1_doc_29_677149</code> encodes the filename and starting position of the document’s jsonl line. So <code class="language-plaintext highlighter-rouge">_29</code> and <code class="language-plaintext highlighter-rouge">_677149</code> indicates the document is in the file <code class="language-plaintext highlighter-rouge">msmarco_v2_doc/msmarco_doc_29</code> at <em>byte</em> offset 677149.</p>
+
+<h2 id="ms-marco-v21-document-corpus---segmented-version">MS MARCO V2.1 Document Corpus - Segmented Version</h2>
+<p>We also provide the community with a segmented version of the MS MARCO V2.1 document corpus. The segmented version of V2.1 has two new fields <code class="language-plaintext highlighter-rouge">start_char</code> and <code class="language-plaintext highlighter-rouge">end_char</code> containing the start and end position of the segment in the body of the corresponding MS MARCO V2.1 document. To get this corpus, we first reproduced the original segmentation from the MS MARCO V2 document corpus, involving steps like finding the precise <code class="language-plaintext highlighter-rouge">spacy</code> version. The resultant process leverages a sliding window size of 10 sentences and a stride of 5 sentences to create segments of text, roughly between 500-1000 characters, making it more manageable for users and baselines. We plan to leverage this resultant segmented MS MARCO V2.1 document corpus heavily in the TREC 2024 RAG Track, more in the upcoming task description. The corpus contains 113,520,750 segments in total.</p>
+
+<h3 id="segment-format">Segment Format</h3>
+<p>Each MS MARCO V2.1 segment has seven fields:</p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">docid</code> which contains the unique segment identifier</li>
+  <li><code class="language-plaintext highlighter-rouge">url</code> of the segment from MS MARCO V2.1 document</li>
+  <li><code class="language-plaintext highlighter-rouge">title</code> which denotes the title of the MS MARCO V2.1 document</li>
+  <li><code class="language-plaintext highlighter-rouge">headings</code> which contains each subheading of the MS MARCO V2.1 document</li>
+  <li><code class="language-plaintext highlighter-rouge">segment</code> contains the chunked text</li>
+  <li><code class="language-plaintext highlighter-rouge">start_char</code> contains the start position character of the segment in the corresponding MS MARCO V2.1 document</li>
+  <li><code class="language-plaintext highlighter-rouge">end_char</code> contains the end position character of the segment in the corresponding MS MARCO V2.1 document</li>
+</ul>
+
+<h3 id="example-1">Example</h3>
+<p>Below is an example of a segment from the segmented MS MARCO V2.1 document corpus:</p>
+
+<div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span>
+ <span class="s">'docid'</span><span class="p">:</span> <span class="s">'msmarco_v2.1_doc_29_677149#3_1637632'</span><span class="p">,</span> 
+ <span class="s">'url'</span><span class="p">:</span> <span class="s">'https://studyelectrical.com/2019/07/aeolian-vibration-of-transmission-conductors.html'</span><span class="p">,</span> 
+ <span class="s">'title'</span><span class="p">:</span> <span class="s">'Aeolian Vibration of Transmission Conductors'</span><span class="p">,</span> 
+ <span class="s">'headings'</span><span class="p">:</span> <span class="s">'Aeolian Vibration of Transmission Conductors</span><span class="se">\n</span><span class="s">Aeolian Vibration of Transmission Conductors</span><span class="se">\n</span><span class="s">What is Aeolian Vibration?</span><span class="se">\n</span><span class="s">Wind causes a variety of motions on transmission line conductors. Important among them are</span><span class="se">\n</span><span class="s">How Aeolian Vibration Occurs?</span><span class="se">\n</span><span class="s">Theory/Mechanism of Aeolian Vibration</span><span class="se">\n</span><span class="s">Factors Affecting Aeolian Vibration</span><span class="se">\n</span><span class="s">Effects of Aeolian Vibration</span><span class="se">\n</span><span class="s">Aeolian Vibration Damping Devices</span><span class="se">\n</span><span class="s">'</span><span class="p">,</span> 
+ <span class="s">'segment'</span><span class="p">:</span> <span class="s">'These motions are generally characterized as low frequency and high amplitude. If these motions are not controlled, they can produce damage to the conductor and other elements in the transmission system. Aeolian vibration, on the other hand, is associated with smooth non-turbulent winds in the range of 2 MPH (miles per hour) to 15 MPH and can occur on a daily basis. Aeolian vibration is characterized by high frequency and low amplitude motion. This article describes the theory and mechanism of aeolian vibration, effects of aeolian vibration and different dampers used to reduce the harmfull effect of aeolian vibration. How Aeolian Vibration Occurs? Aeolian vibrations occur when a smooth wind flow of 2 to 15 mph (1 to 7 m/s) interacts a conductor. When this happens, air accelerates to go around the conductor and then separates behind it as seen in Figure below. Vortex formation and Aeolian Vibration occurring in a Transmission Line</span><span class="se">\n</span><span class="s">This motion creates a low-pressure region at the opposite side of the conductor and the air shows a tendency to move</span><span class="se">\n</span><span class="s">into this vacuum zone. This is the vortex shedding action that creates an alternating pressure imbalance causing the conductor to move up and down at a ninety-degree angle to the flow direction.'</span><span class="p">,</span> 
+ <span class="s">'start_char'</span><span class="p">:</span> <span class="mi">1806</span><span class="p">,</span> 
+ <span class="s">'end_char'</span><span class="p">:</span> <span class="mi">3061</span>
+<span class="p">},</span>
+</code></pre></div></div>
+
+<p>Consider the segment above, the <code class="language-plaintext highlighter-rouge">docid</code> <code class="language-plaintext highlighter-rouge">msmarco_v2.1_doc_29_677149#3_1637632</code> encodes the filename and starting position of the corresponding document’s jsonl line, the segment number of the document (0-indexed), and the starting position of the segment’s jsonl line (filename is the same as that of the document). So <code class="language-plaintext highlighter-rouge">_29</code> and <code class="language-plaintext highlighter-rouge">_677149</code> indicate the corresponding document is in the file <code class="language-plaintext highlighter-rouge">msmarco_v2_doc/msmarco_doc_29</code> at <em>byte</em> offset 677149. The <code class="language-plaintext highlighter-rouge">#3_1637632</code> indicates the segment is the 4th segment for the document <code class="language-plaintext highlighter-rouge">msmarco_v2.1_doc_29_677149</code> and you can find the segment in the file <code class="language-plaintext highlighter-rouge">msmarco_v2_doc_segmented/msmarco_doc_segmented_29</code> at <em>byte</em> offset 1637632.</p>
+
+<h2 id="deduplication-specifics">Deduplication Specifics</h2>
+<p>To avoid issues stemming from duplicate documents plaguing the MS MARCO V2 document corpus, we adopted deduplication. The initial step involved a selection of duplicates and an establishment of equivalence classes of documents, run by Ian Soboroff from NIST, and used an LSH with minhash and 9-gram shingles. Our deduplication process involved selecting a representative <code class="language-plaintext highlighter-rouge">DocID</code> for each equivalence class. Utilizing these DocIDs, we refined our MS MARCO V2 Document collection—both its original and segmented versions—to generate two new corpora. The resultant stats are summarized below:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Collection</th>
+      <th style="text-align: center">Version 2.0 (Original)</th>
+      <th style="text-align: center">Version 2.1 (Ours)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">MS MARCO Document Corpus</td>
+      <td style="text-align: center">11,959,635</td>
+      <td style="text-align: center">10,960,555</td>
+    </tr>
+    <tr>
+      <td style="text-align: center">MS MARCO Document Corpus - Segmented</td>
+      <td style="text-align: center">124,131,414</td>
+      <td style="text-align: center">113,520,750</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="modified-relevance-judgments-for-trec-dl-2021-2023-and-devdev2-sets">Modified relevance judgments for TREC DL 2021-2023 and Dev/Dev2 sets</h2>
+
+<p>We additionally map the relevance judgments from the TREC DL 2021-2023 and Dev/Dev2 sets from the original collection to the MS MARCO V2.1 document corpus. This will allow the community to better leverage the MS MARCO V2.1 document collection to test their retrieval and ranking models.</p>
+
+<h2 id="where-can-i-find-the-corpus">Where can I find the corpus?</h2>
+
+<p>The MS MARCO V2.1 document corpus and its segmented version are available to download courtesy of Microsoft! You can find the details below:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Collection</th>
+      <th style="text-align: center">Filename</th>
+      <th style="text-align: center">File size</th>
+      <th style="text-align: center">Num Records</th>
+      <th style="text-align: center">Format</th>
+      <th style="text-align: center">MD5 Checksum</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">MS MARCO V2.1 Document Corpus</td>
+      <td style="text-align: center"><a href="https://msmarco.z22.web.core.windows.net/msmarcoranking/msmarco_v2.1_doc.tar">msmarco_v2.1_doc.tar</a></td>
+      <td style="text-align: center">28.1 GB</td>
+      <td style="text-align: center">10,960,555</td>
+      <td style="text-align: center">tar of 70 gzipped jsonl files</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">a5950665d6448d3dbaf7135645f1e074</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: center">MS MARCO V2.1 Document Corpus - Segmented</td>
+      <td style="text-align: center"><a href="https://msmarco.z22.web.core.windows.net/msmarcoranking/msmarco_v2.1_doc_segmented.tar">msmarco_v2.1_doc_segmented.tar</a></td>
+      <td style="text-align: center">25.1 GB</td>
+      <td style="text-align: center">113,520,750</td>
+      <td style="text-align: center">tar of 70 gzipped jsonl files</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">3799e7611efffd8daeb257e9ccca4d60</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="and-the-updated-qrels">And the updated qrels?</h2>
+
+<p>The updated qrels for the TREC DL 2021-2023 and Dev/Dev2 sets are available to download via Anserini! You can find the details below:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Set</th>
+      <th style="text-align: center">Filename</th>
+      <th style="text-align: center">Num Records</th>
+      <th style="text-align: center">Format</th>
+      <th style="text-align: center">MD5 Checksum</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">TREC DL 2021</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/qrels.dl21-doc-msmarco-v2.1.txt">qrels.dl21-doc-msmarco-v2.1.txt</a></td>
+      <td style="text-align: center">10,973</td>
+      <td style="text-align: center">TREC qrels format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">6845b6c128aec71027e72078a960600e</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: center">TREC DL 2022</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/qrels.dl22-doc-msmarco-v2.1.txt">qrels.dl22-doc-msmarco-v2.1.txt</a></td>
+      <td style="text-align: center">349,541</td>
+      <td style="text-align: center">TREC qrels format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">ac9f5c6fcb6972d8bf13b07ab150680a</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: center">TREC DL 2023</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/qrels.dl23-doc-msmarco-v2.1.txt">qrels.dl23-doc-msmarco-v2.1.txt</a></td>
+      <td style="text-align: center">15,995</td>
+      <td style="text-align: center">TREC qrels format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">4b30e8850b6fba56289b6c177afe959b</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: center">MS MARCO Dev</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/qrels.msmarco-v2.1-doc.dev.txt">qrels.msmarco-v2.1-doc.dev.txt</a></td>
+      <td style="text-align: center">4,702</td>
+      <td style="text-align: center">TREC qrels format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">089b19dce0a6f74d3f01fd988d439f2f</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: center">MS MARCO Dev2</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/qrels.msmarco-v2.1-doc.dev2.txt">qrels.msmarco-v2.1-doc.dev2.txt</a></td>
+      <td style="text-align: center">5,177</td>
+      <td style="text-align: center">TREC qrels format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">8ff337f2110ea44ba8c5533a7eff6222</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Topics corresponding to the TREC DL 2021-2023 and Dev/Dev2 sets are the same as the original sets, but for convenience you can also find them here:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Set</th>
+      <th style="text-align: center">Filename</th>
+      <th style="text-align: center">Num Records</th>
+      <th style="text-align: center">Format</th>
+      <th style="text-align: center">MD5 Checksum</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center">TREC DL 2021</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/topics.dl21.txt">topics.dl21.txt</a></td>
+      <td style="text-align: center">477</td>
+      <td style="text-align: center">TREC topics format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">46d863434dda18300f5af33ee29c4b28</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: center">TREC DL 2022</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/topics.dl22.txt">topics.dl22.txt</a></td>
+      <td style="text-align: center">500</td>
+      <td style="text-align: center">TREC topics format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">f1bfd53d80e81e58207ce557fd2211a0</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: center">TREC DL 2023</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/topics.dl23.txt">topics.dl23.txt</a></td>
+      <td style="text-align: center">700</td>
+      <td style="text-align: center">TREC topics format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">7df9e17b47cc9aa5d1c9fd5b313e273c</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: center">MS MARCO Dev</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/topics.msmarco-v2-doc.dev.txt">topics.msmarco-v2-doc.dev.txt</a></td>
+      <td style="text-align: center">4,552</td>
+      <td style="text-align: center">TREC topics format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">b05dc19f1d2b8ad729f189328a685aa1</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: center">MS MARCO Dev2</td>
+      <td style="text-align: center"><a href="https://raw.githubusercontent.com/castorini/anserini-tools/master/topics-and-qrels/topics.msmarco-v2-doc.dev2.txt">topics.msmarco-v2-doc.dev2.txt</a></td>
+      <td style="text-align: center">5,000</td>
+      <td style="text-align: center">TREC topics format</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">f000319f1893a7acdd60fdcae0703b95</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="next-steps">Next Steps</h2>
+<p>We have already implemented <a href="https://github.com/castorini/anserini">Anserini</a>/<a href="https://github.com/castorini/pyserini">Pyserini</a> retrieval baselines for these sets and are in the process of packaging things! Additionally, we hope to provide reranking baselines with state-of-the-art RankZephyr, RankGPT, and Cohere Rerank 3 models through <a href="rankllm.ai">RankLLM</a>.</p>
+
+<p>More information on the topics for the TREC 2024 RAG Track will be released soon. Stay tuned!</p>
+
+<p>So long and thanks for all the fish 🐟,</p>
+
+<p>TREC RAG Organizers</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+  
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/trec-rag.github.io/tags/#corpus" class="page__taxonomy-item p-category" rel="tag">Corpus</a><span class="sep">, </span>
+    
+      <a href="/trec-rag.github.io/tags/#trec-2024" class="page__taxonomy-item p-category" rel="tag">TREC 2024</a>
+    
+    </span>
+  </p>
+
+
+
+
+  
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> Categories: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/trec-rag.github.io/categories/#annoucements" class="page__taxonomy-item p-category" rel="tag">Annoucements</a>
+    
+    </span>
+  </p>
+
+
+        
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2024-04-18T04:00:00-04:00">April 18, 2024</time></p>
+
+      </footer>
+
+      <section class="page__share">
+  
+    <h4 class="page__share-title">Share on</h4>
+  
+
+  <a href="https://twitter.com/intent/tweet?via=TREC_RAG&text=TREC+2024+RAG+Corpus%20%2Ftrec-rag.github.io%2Fannoucements%2F2024-corpus-finalization%2F" class="btn btn--twitter" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Twitter"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span> Twitter</span></a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=%2Ftrec-rag.github.io%2Fannoucements%2F2024-corpus-finalization%2F" class="btn btn--facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook"><i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span></a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=%2Ftrec-rag.github.io%2Fannoucements%2F2024-corpus-finalization%2F" class="btn btn--linkedin" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span></a>
+</section>
+
+
+      
+  <nav class="pagination">
+    
+      <a href="/trec-rag.github.io/annoucements/corpus/" class="pagination--pager" title="TREC 2024 RAG - Corpus Discussion
+">Previous</a>
+    
+    
+      <a href="/trec-rag.github.io/annoucements/2024-timeline/" class="pagination--pager" title="TREC 2024 RAG Timeline
+">Next</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    <div class="page__related">
+      <h2 class="page__related-title">You may also enjoy</h2>
+      <div class="grid__wrapper">
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-baselines/" rel="permalink">TREC 2025 RAG Baselines and validator script
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">TREC 2025 RAG - AG input, baseline runs, validator scripts
+
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-topics-released/" rel="permalink">TREC 2025 RAG Topics Released
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">The TREC 2025 RAG Competition is Now Live!
+
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-track-guidelines/" rel="permalink">TREC 2025 RAG Track Guidelines
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          35 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">
+  Version 2.0. Last Updated: Aug 13, 2025
+
+
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/trec-rag.github.io/annoucements/2025-timeline/" rel="permalink">TREC 2025 RAG Timeline
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">
+  Version 1.0. Last Updated: July 23, 2024
+
+
+</p>
+  </article>
+</div>
+
+        
+      </div>
+    </div>
+  
+  
+</div>
+
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        <div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="https://huggingface.co/TREC-RAG" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-database" aria-hidden="true"></i> Dataset</a></li>
+        
+      
+        
+          <li><a href="https://groups.google.com/g/trec-rag-2026-participants" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i> Mailing List</a></li>
+        
+      
+        
+          <li><a href="https://twitter.com/TREC_RAG" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+        
+      
+        
+          <li><a href="https://github.com/TREC-RAG" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+      
+        
+      
+    
+
+    
+      <li><a href="/trec-rag.github.io/feed.xml"><i class="fas fa-fw fa-rss-square" aria-hidden="true"></i> Feed</a></li>
+    
+  </ul>
+</div>
+
+<div class="page__footer-copyright">&copy; 2026 TREC Retrieval-Augmented Generation (RAG) Track. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/trec-rag.github.io/assets/js/main.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>
